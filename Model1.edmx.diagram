@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="137ec553ca7a45d89bfd931eaea994f1" Name="Diagram1" ZoomLevel="74">
+        <EntityTypeShape EntityType="A101VTModel.sysdiagrams" Width="1.5" PointX="5.25" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="A101VTModel.TBLDEPARTMAN" Width="1.5" PointX="6.125" PointY="5.25" />
+        <EntityTypeShape EntityType="A101VTModel.TBLPERSONEL" Width="1.5" PointX="11.875" PointY="6.5" />
+        <AssociationConnector Association="A101VTModel.FK_PERSONEL_DEPARTMAN1" />
+        <EntityTypeShape EntityType="A101VTModel.SIPARIS" Width="1.5" PointX="3.375" PointY="1.875" />
+        <EntityTypeShape EntityType="A101VTModel.URUNLER" Width="1.5" PointX="7.25" PointY="1.5" />
+        <EntityTypeShape EntityType="A101VTModel.TBLFIRMALAR" Width="1.5" PointX="16" PointY="1.5" />
+        <EntityTypeShape EntityType="A101VTModel.TBLODEMETUR" Width="1.5" PointX="3.625" PointY="5.5" />
+        <EntityTypeShape EntityType="A101VTModel.TBLPERSONELODEME" Width="1.5" PointX="4.75" PointY="8.375" />
+        <AssociationConnector Association="A101VTModel.FK_TBLPERSONELODEME_TBLODEMETUR" />
+        <AssociationConnector Association="A101VTModel.FK_TBLPERSONELODEME_TBLPERSONEL" />
+        <EntityTypeShape EntityType="A101VTModel.TBLKASA" Width="1.5" PointX="1.125" PointY="7.375" />
+        <EntityTypeShape EntityType="A101VTModel.TBLCEKSENET" Width="1.5" PointX="13.875" PointY="3.375" />
+        <AssociationConnector Association="A101VTModel.FK_CEKSENET_TBLFIRMALAR1" />
+        <EntityTypeShape EntityType="A101VTModel.TBLPERSONELODEMET" Width="1.5" PointX="7.125" PointY="10.125" />
+        <AssociationConnector Association="A101VTModel.FK_TBLPERSONELODEMET_TBLODEMETUR" />
+        <AssociationConnector Association="A101VTModel.FK_TBLPERSONELODEMET_TBLPERSONEL" />
+        <EntityTypeShape EntityType="A101VTModel.TBLGELIRGIDERTUR" Width="1.5" PointX="1.5" PointY="4.875" />
+        <AssociationConnector Association="A101VTModel.FK_TBLKASA_TBLGELIRGIDERTUR" ManuallyRouted="false" >
+        </AssociationConnector>
+        <EntityTypeShape EntityType="A101VTModel.TBLGUNLUKHARCAMA" Width="1.5" PointX="19" PointY="3.875" />
+        <EntityTypeShape EntityType="A101VTModel.TBLHARCAMATUR" Width="1.5" PointX="17.25" PointY="8" />
+        <AssociationConnector Association="A101VTModel.FK_TBLGUNLUKHARCAMA_TBLHARCAMATUR" ManuallyRouted="false" >
+        </AssociationConnector>
+        <EntityTypeShape EntityType="A101VTModel.TBLFIRMAHAREKETLERI" Width="1.5" PointX="18.25" PointY="0.75" />
+        <EntityTypeShape EntityType="A101VTModel.TBLFIRMAYAODEME" Width="2.375" PointX="18.25" PointY="11.5" />
+        <AssociationConnector Association="A101VTModel.FK_TBLFIRMAHAREKETLERI_TBLFIRMALAR" />
+        <AssociationConnector Association="A101VTModel.FK_TBLFIRMAHAREKETLERI_URUNLER" />
+        <AssociationConnector Association="A101VTModel.FK_TBLFIRMAYAODEME_TBLFIRMALAR" />
+        <AssociationConnector Association="A101VTModel.FK_URUNLER_TBLFIRMALAR" />
+        <EntityTypeShape EntityType="A101VTModel.TBLMUSTERI" Width="1.5" PointX="0.75" PointY="13.375" />
+        <EntityTypeShape EntityType="A101VTModel.TBLMUSTERIBORC" Width="1.5" PointX="3" PointY="15" />
+        <EntityTypeShape EntityType="A101VTModel.TBLMUSTERIODEME" Width="1.5" PointX="3" PointY="12.125" />
+        <AssociationConnector Association="A101VTModel.FK_TBLMUSTERIBORC_TBLMUSTERI" />
+        <AssociationConnector Association="A101VTModel.FK_TBLMUSTERIODEME_TBLMUSTERI" />
+        <EntityTypeShape EntityType="A101VTModel.TBLHATIRLAT" Width="1.5" PointX="0.75" PointY="0.75" />
+        <EntityTypeShape EntityType="A101VTModel.TBLHESAPODEME" Width="1.5" PointX="16.375" PointY="15" />
+        <EntityTypeShape EntityType="A101VTModel.TBLODEMETURU" Width="1.5" PointX="14.125" PointY="15.75" />
+        <EntityTypeShape EntityType="A101VTModel.TBLSATIS" Width="1.5" PointX="20.375" PointY="7.75" />
+        <EntityTypeShape EntityType="A101VTModel.TBLSERVISTURU" Width="1.5" PointX="11.875" PointY="12.875" />
+        <AssociationConnector Association="A101VTModel.FK_TBLHESAPODEME_TBLMUSTERI" />
+        <AssociationConnector Association="A101VTModel.FK_TBLHESAPODEME_TBLODEMETURU" />
+        <AssociationConnector Association="A101VTModel.FK_TBLSATIS_URUNLER" />
+        <EntityTypeShape EntityType="A101VTModel.TBLADISYON" Width="1.5" PointX="14.125" PointY="9.25" />
+        <AssociationConnector Association="A101VTModel.FK_TBLADISYON_TBLPERSONEL" />
+        <AssociationConnector Association="A101VTModel.FK_TBLADISYON_TBLSERVISTURU" />
+        <AssociationConnector Association="A101VTModel.FK_TBLHESAPODEME_TBLADISYON" />
+        <AssociationConnector Association="A101VTModel.FK_TBLSATIS_TBLADISYON" />
+        <EntityTypeShape EntityType="A101VTModel.TBLURUNKATEGORI" Width="1.5" PointX="8.375" PointY="6.875" />
+        <AssociationConnector Association="A101VTModel.FK_URUNLER_TBLURUNKATEGORI" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

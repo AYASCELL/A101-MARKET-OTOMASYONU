@@ -1,0 +1,761 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="A101VTModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="SIPARIS">
+    <Key>
+      <PropertyRef Name="SIPARISID" />
+    </Key>
+    <Property Name="SIPARISID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="URUN" Type="int" />
+    <Property Name="MUSTERI" Type="int" />
+    <Property Name="TARIH" Type="smalldatetime" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="principal_id" Type="int" Nullable="false" />
+    <Property Name="diagram_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="version" Type="int" />
+    <Property Name="definition" Type="varbinary(max)" />
+  </EntityType>
+  <EntityType Name="TBLADISYON">
+    <Key>
+      <PropertyRef Name="ADISYONID" />
+    </Key>
+    <Property Name="ADISYONID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SERVISTURNO" Type="int" />
+    <Property Name="PERSONELID" Type="int" />
+    <Property Name="MUSTERIID" Type="int" />
+    <Property Name="TARIH" Type="smalldatetime" />
+    <Property Name="DURUM" Type="bit" />
+  </EntityType>
+  <EntityType Name="TBLCEKSENET">
+    <Key>
+      <PropertyRef Name="CEKSENETID" />
+    </Key>
+    <Property Name="CEKSENETID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TUR" Type="bit" />
+    <Property Name="YAZMATARIHI" Type="date" />
+    <Property Name="ODEMETARIHI" Type="date" />
+    <Property Name="FIRMA" Type="int" />
+    <Property Name="TUTAR" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="DURUM" Type="bit" />
+    <Property Name="ACIKLAMA" Type="nvarchar" MaxLength="200" />
+  </EntityType>
+  <EntityType Name="TBLDEPARTMAN">
+    <Key>
+      <PropertyRef Name="DEPARTMANID" />
+    </Key>
+    <Property Name="DEPARTMANID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="DEPARTMANADI" Type="nvarchar" MaxLength="50" />
+    <Property Name="DURUM" Type="bit" />
+  </EntityType>
+  <EntityType Name="TBLFIRMAHAREKETLERI">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="URUN" Type="int" />
+    <Property Name="ACIKLAMA" Type="nvarchar" MaxLength="500" />
+    <Property Name="TUTAR" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="TARIH" Type="smalldatetime" />
+    <Property Name="MIKTAR" Type="int" />
+    <Property Name="FIRMA" Type="int" />
+  </EntityType>
+  <EntityType Name="TBLFIRMALAR">
+    <Key>
+      <PropertyRef Name="FIRMAID" />
+    </Key>
+    <Property Name="FIRMAID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="FIRMAADI" Type="nvarchar" MaxLength="200" />
+    <Property Name="YETKILI" Type="nvarchar" MaxLength="200" />
+    <Property Name="UNVAN" Type="nvarchar" MaxLength="200" />
+    <Property Name="TELEFON" Type="nvarchar" MaxLength="13" />
+    <Property Name="ADRES" Type="nvarchar" MaxLength="300" />
+    <Property Name="FIRMALOGO" Type="nvarchar" MaxLength="200" />
+    <Property Name="DURUM" Type="bit" />
+    <Property Name="BORC" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="EPOSTA" Type="nvarchar" MaxLength="200" />
+  </EntityType>
+  <EntityType Name="TBLFIRMAYAODEME">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="FIRMA" Type="int" />
+    <Property Name="TARIH" Type="smalldatetime" />
+    <Property Name="TUTAR" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ACIKLAMA" Type="nvarchar" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="TBLGELIRGIDERTUR">
+    <Key>
+      <PropertyRef Name="GELIRGIDERTURID" />
+    </Key>
+    <Property Name="GELIRGIDERTURID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="GELIRGIDERTURU" Type="nvarchar" MaxLength="200" />
+  </EntityType>
+  <EntityType Name="TBLGUNLUKHARCAMA">
+    <Key>
+      <PropertyRef Name="HARCAID" />
+    </Key>
+    <Property Name="HARCAID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="HARCAMATURU" Type="int" />
+    <Property Name="ACIKLAMA" Type="nvarchar" MaxLength="200" />
+    <Property Name="TUTAR" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="TARIH" Type="smalldatetime" />
+  </EntityType>
+  <EntityType Name="TBLHARCAMATUR">
+    <Key>
+      <PropertyRef Name="HARCATURID" />
+    </Key>
+    <Property Name="HARCATURID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="HARCAMATURU" Type="nvarchar" MaxLength="200" />
+  </EntityType>
+  <EntityType Name="TBLHATIRLAT">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="BASLIK" Type="nvarchar" MaxLength="200" />
+    <Property Name="ACIKLAMA" Type="nvarchar" MaxLength="500" />
+    <Property Name="TARIH" Type="smalldatetime" />
+  </EntityType>
+  <EntityType Name="TBLHESAPODEME">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ADISYONID" Type="int" />
+    <Property Name="ODEMETURID" Type="int" />
+    <Property Name="ARATOPLAM" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="KDVTUTAR" Type="decimal" Precision="18" Scale="0" />
+    <Property Name="INDIRIM" Type="decimal" Precision="18" Scale="0" />
+    <Property Name="TOPLAMTUTAR" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="TARIH" Type="smalldatetime" />
+    <Property Name="MUSTERIID" Type="int" />
+    <Property Name="DURUM" Type="bit" />
+  </EntityType>
+  <EntityType Name="TBLKASA">
+    <Key>
+      <PropertyRef Name="KASAID" />
+    </Key>
+    <Property Name="KASAID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TUR" Type="bit" />
+    <Property Name="TARIH" Type="smalldatetime" />
+    <Property Name="TUTAR" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ACIKLAMA" Type="nvarchar(max)" />
+    <Property Name="GELIRGIDERTURU" Type="int" />
+  </EntityType>
+  <EntityType Name="TBLMUSTERI">
+    <Key>
+      <PropertyRef Name="MUSTERIID" />
+    </Key>
+    <Property Name="MUSTERIID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="MUSTERIADI" Type="nvarchar" MaxLength="200" />
+    <Property Name="MUSTERISOYADI" Type="nvarchar" MaxLength="200" />
+    <Property Name="TELEFON" Type="char" MaxLength="12" />
+    <Property Name="ADRES" Type="nvarchar" MaxLength="300" />
+    <Property Name="DURUM" Type="bit" />
+  </EntityType>
+  <EntityType Name="TBLMUSTERIBORC">
+    <Key>
+      <PropertyRef Name="BORCID" />
+    </Key>
+    <Property Name="BORCID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TARIH" Type="smalldatetime" />
+    <Property Name="ACIKLAMA" Type="nvarchar" MaxLength="500" />
+    <Property Name="TUTAR" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="MUSTERI" Type="int" />
+  </EntityType>
+  <EntityType Name="TBLMUSTERIODEME">
+    <Key>
+      <PropertyRef Name="ODEMEID" />
+    </Key>
+    <Property Name="ODEMEID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TARIH" Type="smalldatetime" />
+    <Property Name="ACIKLAMA" Type="nvarchar" MaxLength="500" />
+    <Property Name="TUTAR" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="MUSTERI" Type="int" />
+  </EntityType>
+  <EntityType Name="TBLODEMETUR">
+    <Key>
+      <PropertyRef Name="TURID" />
+    </Key>
+    <Property Name="TURID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ODEMETURU" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="TBLODEMETURU">
+    <Key>
+      <PropertyRef Name="ODEMEID" />
+    </Key>
+    <Property Name="ODEMEID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ODEMETURU" Type="nvarchar" MaxLength="50" />
+    <Property Name="ACIKLAMA" Type="nvarchar" MaxLength="50" />
+    <Property Name="DURUM" Type="bit" />
+  </EntityType>
+  <EntityType Name="TBLPERSONEL">
+    <Key>
+      <PropertyRef Name="PERSONELID" />
+    </Key>
+    <Property Name="PERSONELID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TC" Type="char" MaxLength="11" />
+    <Property Name="ADI" Type="nvarchar" MaxLength="200" />
+    <Property Name="SOYADI" Type="nvarchar" MaxLength="200" />
+    <Property Name="DEPARTMAN" Type="int" />
+    <Property Name="CINSIYET" Type="bit" />
+    <Property Name="DOGUMYERI" Type="nvarchar" MaxLength="200" />
+    <Property Name="DOGUMTARIHI" Type="date" />
+    <Property Name="MEDENI" Type="bit" />
+    <Property Name="MAAS" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="DURUM" Type="bit" />
+    <Property Name="RESIM" Type="nvarchar(max)" />
+    <Property Name="TELEFON" Type="nvarchar" MaxLength="13" />
+    <Property Name="GIRISTARIHI" Type="smalldatetime" />
+    <Property Name="CIKISTARIHI" Type="smalldatetime" />
+  </EntityType>
+  <EntityType Name="TBLPERSONELODEME">
+    <Key>
+      <PropertyRef Name="PERODEMEID" />
+    </Key>
+    <Property Name="PERODEMEID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ODEMETURU" Type="int" />
+    <Property Name="TARIH" Type="smalldatetime" />
+    <Property Name="ODENEN" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PERID" Type="int" />
+  </EntityType>
+  <EntityType Name="TBLPERSONELODEMET">
+    <Key>
+      <PropertyRef Name="PERODEMEIDT" />
+    </Key>
+    <Property Name="PERODEMEIDT" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ODEMEMETURT" Type="int" />
+    <Property Name="TARIHT" Type="smalldatetime" />
+    <Property Name="ODENENT" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PERIDT" Type="int" />
+  </EntityType>
+  <EntityType Name="TBLSATIS">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ADISYON" Type="int" />
+    <Property Name="URUNID" Type="int" />
+    <Property Name="ADET" Type="int" />
+    <Property Name="DURUM" Type="bit" />
+  </EntityType>
+  <EntityType Name="TBLSERVISTURU">
+    <Key>
+      <PropertyRef Name="SERVISID" />
+    </Key>
+    <Property Name="SERVISID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SERVISTURU" Type="nvarchar" MaxLength="50" />
+    <Property Name="ACIKLAMA" Type="nvarchar" MaxLength="50" />
+    <Property Name="DURUM" Type="bit" />
+  </EntityType>
+  <EntityType Name="TBLURUNKATEGORI">
+    <Key>
+      <PropertyRef Name="KATEGORIID" />
+    </Key>
+    <Property Name="KATEGORIID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="KATEGORIADI" Type="nvarchar" MaxLength="100" />
+    <Property Name="DURUM" Type="bit" />
+  </EntityType>
+  <EntityType Name="URUNLER">
+    <Key>
+      <PropertyRef Name="URUNID" />
+    </Key>
+    <Property Name="URUNID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="BARKODNO" Type="nvarchar" MaxLength="13" />
+    <Property Name="URUNADI" Type="nvarchar" MaxLength="200" />
+    <Property Name="ALISFIYATI" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="SATISFIYATI" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="MIKTAR" Type="int" />
+    <Property Name="MARKA" Type="nvarchar" MaxLength="100" />
+    <Property Name="FIRMA" Type="int" />
+    <Property Name="KATEGORI" Type="int" />
+  </EntityType>
+  <Association Name="FK_CEKSENET_TBLFIRMALAR">
+    <End Role="TBLFIRMALAR" Type="Self.TBLFIRMALAR" Multiplicity="0..1" />
+    <End Role="TBLCEKSENET" Type="Self.TBLCEKSENET" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLFIRMALAR">
+        <PropertyRef Name="FIRMAID" />
+      </Principal>
+      <Dependent Role="TBLCEKSENET">
+        <PropertyRef Name="FIRMA" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PERSONEL_DEPARTMAN">
+    <End Role="TBLDEPARTMAN" Type="Self.TBLDEPARTMAN" Multiplicity="0..1" />
+    <End Role="TBLPERSONEL" Type="Self.TBLPERSONEL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLDEPARTMAN">
+        <PropertyRef Name="DEPARTMANID" />
+      </Principal>
+      <Dependent Role="TBLPERSONEL">
+        <PropertyRef Name="DEPARTMAN" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLADISYON_TBLPERSONEL">
+    <End Role="TBLPERSONEL" Type="Self.TBLPERSONEL" Multiplicity="0..1" />
+    <End Role="TBLADISYON" Type="Self.TBLADISYON" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLPERSONEL">
+        <PropertyRef Name="PERSONELID" />
+      </Principal>
+      <Dependent Role="TBLADISYON">
+        <PropertyRef Name="PERSONELID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLADISYON_TBLSERVISTURU">
+    <End Role="TBLSERVISTURU" Type="Self.TBLSERVISTURU" Multiplicity="0..1" />
+    <End Role="TBLADISYON" Type="Self.TBLADISYON" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLSERVISTURU">
+        <PropertyRef Name="SERVISID" />
+      </Principal>
+      <Dependent Role="TBLADISYON">
+        <PropertyRef Name="SERVISTURNO" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLFIRMAHAREKETLERI_TBLFIRMALAR">
+    <End Role="TBLFIRMALAR" Type="Self.TBLFIRMALAR" Multiplicity="0..1" />
+    <End Role="TBLFIRMAHAREKETLERI" Type="Self.TBLFIRMAHAREKETLERI" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLFIRMALAR">
+        <PropertyRef Name="FIRMAID" />
+      </Principal>
+      <Dependent Role="TBLFIRMAHAREKETLERI">
+        <PropertyRef Name="FIRMA" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLFIRMAHAREKETLERI_URUNLER">
+    <End Role="URUNLER" Type="Self.URUNLER" Multiplicity="0..1" />
+    <End Role="TBLFIRMAHAREKETLERI" Type="Self.TBLFIRMAHAREKETLERI" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="URUNLER">
+        <PropertyRef Name="URUNID" />
+      </Principal>
+      <Dependent Role="TBLFIRMAHAREKETLERI">
+        <PropertyRef Name="URUN" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLFIRMAYAODEME_TBLFIRMALAR">
+    <End Role="TBLFIRMALAR" Type="Self.TBLFIRMALAR" Multiplicity="0..1" />
+    <End Role="TBLFIRMAYAODEME" Type="Self.TBLFIRMAYAODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLFIRMALAR">
+        <PropertyRef Name="FIRMAID" />
+      </Principal>
+      <Dependent Role="TBLFIRMAYAODEME">
+        <PropertyRef Name="FIRMA" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLGUNLUKHARCAMA_TBLHARCAMATUR">
+    <End Role="TBLHARCAMATUR" Type="Self.TBLHARCAMATUR" Multiplicity="0..1" />
+    <End Role="TBLGUNLUKHARCAMA" Type="Self.TBLGUNLUKHARCAMA" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLHARCAMATUR">
+        <PropertyRef Name="HARCATURID" />
+      </Principal>
+      <Dependent Role="TBLGUNLUKHARCAMA">
+        <PropertyRef Name="HARCAMATURU" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLHESAPODEME_TBLADISYON">
+    <End Role="TBLADISYON" Type="Self.TBLADISYON" Multiplicity="0..1" />
+    <End Role="TBLHESAPODEME" Type="Self.TBLHESAPODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLADISYON">
+        <PropertyRef Name="ADISYONID" />
+      </Principal>
+      <Dependent Role="TBLHESAPODEME">
+        <PropertyRef Name="ADISYONID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLHESAPODEME_TBLMUSTERI">
+    <End Role="TBLMUSTERI" Type="Self.TBLMUSTERI" Multiplicity="0..1" />
+    <End Role="TBLHESAPODEME" Type="Self.TBLHESAPODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLMUSTERI">
+        <PropertyRef Name="MUSTERIID" />
+      </Principal>
+      <Dependent Role="TBLHESAPODEME">
+        <PropertyRef Name="MUSTERIID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLHESAPODEME_TBLODEMETURU">
+    <End Role="TBLODEMETURU" Type="Self.TBLODEMETURU" Multiplicity="0..1" />
+    <End Role="TBLHESAPODEME" Type="Self.TBLHESAPODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLODEMETURU">
+        <PropertyRef Name="ODEMEID" />
+      </Principal>
+      <Dependent Role="TBLHESAPODEME">
+        <PropertyRef Name="ODEMETURID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLKASA_TBLGELIRGIDERTUR">
+    <End Role="TBLGELIRGIDERTUR" Type="Self.TBLGELIRGIDERTUR" Multiplicity="0..1" />
+    <End Role="TBLKASA" Type="Self.TBLKASA" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLGELIRGIDERTUR">
+        <PropertyRef Name="GELIRGIDERTURID" />
+      </Principal>
+      <Dependent Role="TBLKASA">
+        <PropertyRef Name="GELIRGIDERTURU" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLMUSTERIBORC_TBLMUSTERI">
+    <End Role="TBLMUSTERI" Type="Self.TBLMUSTERI" Multiplicity="0..1" />
+    <End Role="TBLMUSTERIBORC" Type="Self.TBLMUSTERIBORC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLMUSTERI">
+        <PropertyRef Name="MUSTERIID" />
+      </Principal>
+      <Dependent Role="TBLMUSTERIBORC">
+        <PropertyRef Name="MUSTERI" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLMUSTERIODEME_TBLMUSTERI">
+    <End Role="TBLMUSTERI" Type="Self.TBLMUSTERI" Multiplicity="0..1" />
+    <End Role="TBLMUSTERIODEME" Type="Self.TBLMUSTERIODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLMUSTERI">
+        <PropertyRef Name="MUSTERIID" />
+      </Principal>
+      <Dependent Role="TBLMUSTERIODEME">
+        <PropertyRef Name="MUSTERI" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLPERSONELODEME_TBLODEMETUR">
+    <End Role="TBLODEMETUR" Type="Self.TBLODEMETUR" Multiplicity="0..1" />
+    <End Role="TBLPERSONELODEME" Type="Self.TBLPERSONELODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLODEMETUR">
+        <PropertyRef Name="TURID" />
+      </Principal>
+      <Dependent Role="TBLPERSONELODEME">
+        <PropertyRef Name="ODEMETURU" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLPERSONELODEME_TBLPERSONEL1">
+    <End Role="TBLPERSONEL" Type="Self.TBLPERSONEL" Multiplicity="0..1" />
+    <End Role="TBLPERSONELODEME" Type="Self.TBLPERSONELODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLPERSONEL">
+        <PropertyRef Name="PERSONELID" />
+      </Principal>
+      <Dependent Role="TBLPERSONELODEME">
+        <PropertyRef Name="PERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLPERSONELODEMET_TBLODEMETUR">
+    <End Role="TBLODEMETUR" Type="Self.TBLODEMETUR" Multiplicity="0..1" />
+    <End Role="TBLPERSONELODEMET" Type="Self.TBLPERSONELODEMET" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLODEMETUR">
+        <PropertyRef Name="TURID" />
+      </Principal>
+      <Dependent Role="TBLPERSONELODEMET">
+        <PropertyRef Name="ODEMEMETURT" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLPERSONELODEMET_TBLPERSONEL">
+    <End Role="TBLPERSONEL" Type="Self.TBLPERSONEL" Multiplicity="0..1" />
+    <End Role="TBLPERSONELODEMET" Type="Self.TBLPERSONELODEMET" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLPERSONEL">
+        <PropertyRef Name="PERSONELID" />
+      </Principal>
+      <Dependent Role="TBLPERSONELODEMET">
+        <PropertyRef Name="PERIDT" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLSATIS_TBLADISYON">
+    <End Role="TBLADISYON" Type="Self.TBLADISYON" Multiplicity="0..1" />
+    <End Role="TBLSATIS" Type="Self.TBLSATIS" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLADISYON">
+        <PropertyRef Name="ADISYONID" />
+      </Principal>
+      <Dependent Role="TBLSATIS">
+        <PropertyRef Name="ADISYON" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLSATIS_URUNLER">
+    <End Role="URUNLER" Type="Self.URUNLER" Multiplicity="0..1" />
+    <End Role="TBLSATIS" Type="Self.TBLSATIS" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="URUNLER">
+        <PropertyRef Name="URUNID" />
+      </Principal>
+      <Dependent Role="TBLSATIS">
+        <PropertyRef Name="URUNID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_URUNLER_TBLFIRMALAR">
+    <End Role="TBLFIRMALAR" Type="Self.TBLFIRMALAR" Multiplicity="0..1" />
+    <End Role="URUNLER" Type="Self.URUNLER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLFIRMALAR">
+        <PropertyRef Name="FIRMAID" />
+      </Principal>
+      <Dependent Role="URUNLER">
+        <PropertyRef Name="FIRMA" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_URUNLER_TBLURUNKATEGORI">
+    <End Role="TBLURUNKATEGORI" Type="Self.TBLURUNKATEGORI" Multiplicity="0..1" />
+    <End Role="URUNLER" Type="Self.URUNLER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLURUNKATEGORI">
+        <PropertyRef Name="KATEGORIID" />
+      </Principal>
+      <Dependent Role="URUNLER">
+        <PropertyRef Name="KATEGORI" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Function Name="DeparmanGetir" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="DepartmanAra" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="DepartmanAdi" Type="int" Mode="In" />
+  </Function>
+  <Function Name="DepartmanGuncelle" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="DepartmanGuncelle" Type="nvarchar" Mode="In" />
+    <Parameter Name="GelenId" Type="int" Mode="In" />
+  </Function>
+  <Function Name="DepartmanKaydet" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="DepartmanAdi" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="DepartmanPersonelGetir" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="TiklananPersonel" Type="int" Mode="In" />
+  </Function>
+  <Function Name="DepartmanSil" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="GelenId" Type="int" Mode="In" />
+  </Function>
+  <Function Name="FirmaAra" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="FirmaAdi" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="FirmaGetir" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="FirmaGuncelle" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="FirmaGelenID" Type="int" Mode="In" />
+    <Parameter Name="FirmaAdi" Type="nvarchar" Mode="In" />
+    <Parameter Name="Yetkili" Type="nvarchar" Mode="In" />
+    <Parameter Name="Unvan" Type="nvarchar" Mode="In" />
+    <Parameter Name="Telefon" Type="nvarchar" Mode="In" />
+    <Parameter Name="Adres" Type="nvarchar" Mode="In" />
+    <Parameter Name="EPosta" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="FirmaKaydet" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="FirmaAdi" Type="nvarchar" Mode="In" />
+    <Parameter Name="Yetkili" Type="nvarchar" Mode="In" />
+    <Parameter Name="Unvan" Type="nvarchar" Mode="In" />
+    <Parameter Name="Telefon" Type="nvarchar" Mode="In" />
+    <Parameter Name="Adres" Type="nvarchar" Mode="In" />
+    <Parameter Name="EPosta" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="fn_diagramobjects" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="int" />
+  <Function Name="PersonelEkle" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="TCKimlik" Type="nchar" Mode="In" />
+    <Parameter Name="Adi" Type="nvarchar" Mode="In" />
+    <Parameter Name="Soyadi" Type="nvarchar" Mode="In" />
+    <Parameter Name="Gorevi" Type="int" Mode="In" />
+    <Parameter Name="Telefon" Type="nvarchar" Mode="In" />
+    <Parameter Name="Cinsiyet" Type="bit" Mode="In" />
+    <Parameter Name="Adres" Type="nvarchar" Mode="In" />
+    <Parameter Name="DogumTarihi" Type="date" Mode="In" />
+    <Parameter Name="MedeniHali" Type="bit" Mode="In" />
+    <Parameter Name="Maas" Type="decimal" Mode="In" />
+    <Parameter Name="Resim" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="sp_alterdiagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+    <Parameter Name="version" Type="int" Mode="In" />
+    <Parameter Name="definition" Type="varbinary(max)" Mode="In" />
+  </Function>
+  <Function Name="sp_creatediagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+    <Parameter Name="version" Type="int" Mode="In" />
+    <Parameter Name="definition" Type="varbinary(max)" Mode="In" />
+  </Function>
+  <Function Name="sp_dropdiagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+  </Function>
+  <Function Name="sp_helpdiagramdefinition" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+  </Function>
+  <Function Name="sp_helpdiagrams" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+  </Function>
+  <Function Name="sp_renamediagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
+    <Parameter Name="owner_id" Type="int" Mode="In" />
+    <Parameter Name="new_diagramname" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="sp_upgraddiagrams" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="UrunEkle" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="BarkodNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="UrunAdi" Type="nvarchar" Mode="In" />
+    <Parameter Name="AlisFiyati" Type="decimal" Mode="In" />
+    <Parameter Name="SatisFiyati" Type="decimal" Mode="In" />
+    <Parameter Name="Miktar" Type="int" Mode="In" />
+    <Parameter Name="Marka" Type="nvarchar" Mode="In" />
+    <Parameter Name="Firma" Type="int" Mode="In" />
+    <Parameter Name="Kategori" Type="int" Mode="In" />
+  </Function>
+  <Function Name="UrunGuncelle" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="UrunGelenID" Type="int" Mode="In" />
+    <Parameter Name="BarkodNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="UrunAdi" Type="nvarchar" Mode="In" />
+    <Parameter Name="AlisFiyati" Type="decimal" Mode="In" />
+    <Parameter Name="SatisFiyati" Type="decimal" Mode="In" />
+    <Parameter Name="Miktar" Type="int" Mode="In" />
+    <Parameter Name="Marka" Type="nvarchar" Mode="In" />
+    <Parameter Name="Firma" Type="int" Mode="In" />
+    <Parameter Name="Kategori" Type="int" Mode="In" />
+  </Function>
+  <EntityContainer Name="A101VTModelStoreContainer">
+    <EntitySet Name="SIPARIS" EntityType="Self.SIPARIS" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLADISYON" EntityType="Self.TBLADISYON" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLCEKSENET" EntityType="Self.TBLCEKSENET" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLDEPARTMAN" EntityType="Self.TBLDEPARTMAN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLFIRMAHAREKETLERI" EntityType="Self.TBLFIRMAHAREKETLERI" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLFIRMALAR" EntityType="Self.TBLFIRMALAR" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLFIRMAYAODEME" EntityType="Self.TBLFIRMAYAODEME" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLGELIRGIDERTUR" EntityType="Self.TBLGELIRGIDERTUR" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLGUNLUKHARCAMA" EntityType="Self.TBLGUNLUKHARCAMA" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLHARCAMATUR" EntityType="Self.TBLHARCAMATUR" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLHATIRLAT" EntityType="Self.TBLHATIRLAT" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLHESAPODEME" EntityType="Self.TBLHESAPODEME" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLKASA" EntityType="Self.TBLKASA" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLMUSTERI" EntityType="Self.TBLMUSTERI" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLMUSTERIBORC" EntityType="Self.TBLMUSTERIBORC" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLMUSTERIODEME" EntityType="Self.TBLMUSTERIODEME" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLODEMETUR" EntityType="Self.TBLODEMETUR" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLODEMETURU" EntityType="Self.TBLODEMETURU" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLPERSONEL" EntityType="Self.TBLPERSONEL" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLPERSONELODEME" EntityType="Self.TBLPERSONELODEME" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLPERSONELODEMET" EntityType="Self.TBLPERSONELODEMET" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLSATIS" EntityType="Self.TBLSATIS" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLSERVISTURU" EntityType="Self.TBLSERVISTURU" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBLURUNKATEGORI" EntityType="Self.TBLURUNKATEGORI" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="URUNLER" EntityType="Self.URUNLER" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_CEKSENET_TBLFIRMALAR" Association="Self.FK_CEKSENET_TBLFIRMALAR">
+      <End Role="TBLFIRMALAR" EntitySet="TBLFIRMALAR" />
+      <End Role="TBLCEKSENET" EntitySet="TBLCEKSENET" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PERSONEL_DEPARTMAN" Association="Self.FK_PERSONEL_DEPARTMAN">
+      <End Role="TBLDEPARTMAN" EntitySet="TBLDEPARTMAN" />
+      <End Role="TBLPERSONEL" EntitySet="TBLPERSONEL" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLADISYON_TBLPERSONEL" Association="Self.FK_TBLADISYON_TBLPERSONEL">
+      <End Role="TBLPERSONEL" EntitySet="TBLPERSONEL" />
+      <End Role="TBLADISYON" EntitySet="TBLADISYON" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLADISYON_TBLSERVISTURU" Association="Self.FK_TBLADISYON_TBLSERVISTURU">
+      <End Role="TBLSERVISTURU" EntitySet="TBLSERVISTURU" />
+      <End Role="TBLADISYON" EntitySet="TBLADISYON" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLFIRMAHAREKETLERI_TBLFIRMALAR" Association="Self.FK_TBLFIRMAHAREKETLERI_TBLFIRMALAR">
+      <End Role="TBLFIRMALAR" EntitySet="TBLFIRMALAR" />
+      <End Role="TBLFIRMAHAREKETLERI" EntitySet="TBLFIRMAHAREKETLERI" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLFIRMAHAREKETLERI_URUNLER" Association="Self.FK_TBLFIRMAHAREKETLERI_URUNLER">
+      <End Role="URUNLER" EntitySet="URUNLER" />
+      <End Role="TBLFIRMAHAREKETLERI" EntitySet="TBLFIRMAHAREKETLERI" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLFIRMAYAODEME_TBLFIRMALAR" Association="Self.FK_TBLFIRMAYAODEME_TBLFIRMALAR">
+      <End Role="TBLFIRMALAR" EntitySet="TBLFIRMALAR" />
+      <End Role="TBLFIRMAYAODEME" EntitySet="TBLFIRMAYAODEME" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLGUNLUKHARCAMA_TBLHARCAMATUR" Association="Self.FK_TBLGUNLUKHARCAMA_TBLHARCAMATUR">
+      <End Role="TBLHARCAMATUR" EntitySet="TBLHARCAMATUR" />
+      <End Role="TBLGUNLUKHARCAMA" EntitySet="TBLGUNLUKHARCAMA" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLHESAPODEME_TBLADISYON" Association="Self.FK_TBLHESAPODEME_TBLADISYON">
+      <End Role="TBLADISYON" EntitySet="TBLADISYON" />
+      <End Role="TBLHESAPODEME" EntitySet="TBLHESAPODEME" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLHESAPODEME_TBLMUSTERI" Association="Self.FK_TBLHESAPODEME_TBLMUSTERI">
+      <End Role="TBLMUSTERI" EntitySet="TBLMUSTERI" />
+      <End Role="TBLHESAPODEME" EntitySet="TBLHESAPODEME" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLHESAPODEME_TBLODEMETURU" Association="Self.FK_TBLHESAPODEME_TBLODEMETURU">
+      <End Role="TBLODEMETURU" EntitySet="TBLODEMETURU" />
+      <End Role="TBLHESAPODEME" EntitySet="TBLHESAPODEME" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLKASA_TBLGELIRGIDERTUR" Association="Self.FK_TBLKASA_TBLGELIRGIDERTUR">
+      <End Role="TBLGELIRGIDERTUR" EntitySet="TBLGELIRGIDERTUR" />
+      <End Role="TBLKASA" EntitySet="TBLKASA" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLMUSTERIBORC_TBLMUSTERI" Association="Self.FK_TBLMUSTERIBORC_TBLMUSTERI">
+      <End Role="TBLMUSTERI" EntitySet="TBLMUSTERI" />
+      <End Role="TBLMUSTERIBORC" EntitySet="TBLMUSTERIBORC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLMUSTERIODEME_TBLMUSTERI" Association="Self.FK_TBLMUSTERIODEME_TBLMUSTERI">
+      <End Role="TBLMUSTERI" EntitySet="TBLMUSTERI" />
+      <End Role="TBLMUSTERIODEME" EntitySet="TBLMUSTERIODEME" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLPERSONELODEME_TBLODEMETUR" Association="Self.FK_TBLPERSONELODEME_TBLODEMETUR">
+      <End Role="TBLODEMETUR" EntitySet="TBLODEMETUR" />
+      <End Role="TBLPERSONELODEME" EntitySet="TBLPERSONELODEME" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLPERSONELODEME_TBLPERSONEL1" Association="Self.FK_TBLPERSONELODEME_TBLPERSONEL1">
+      <End Role="TBLPERSONEL" EntitySet="TBLPERSONEL" />
+      <End Role="TBLPERSONELODEME" EntitySet="TBLPERSONELODEME" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLPERSONELODEMET_TBLODEMETUR" Association="Self.FK_TBLPERSONELODEMET_TBLODEMETUR">
+      <End Role="TBLODEMETUR" EntitySet="TBLODEMETUR" />
+      <End Role="TBLPERSONELODEMET" EntitySet="TBLPERSONELODEMET" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLPERSONELODEMET_TBLPERSONEL" Association="Self.FK_TBLPERSONELODEMET_TBLPERSONEL">
+      <End Role="TBLPERSONEL" EntitySet="TBLPERSONEL" />
+      <End Role="TBLPERSONELODEMET" EntitySet="TBLPERSONELODEMET" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLSATIS_TBLADISYON" Association="Self.FK_TBLSATIS_TBLADISYON">
+      <End Role="TBLADISYON" EntitySet="TBLADISYON" />
+      <End Role="TBLSATIS" EntitySet="TBLSATIS" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLSATIS_URUNLER" Association="Self.FK_TBLSATIS_URUNLER">
+      <End Role="URUNLER" EntitySet="URUNLER" />
+      <End Role="TBLSATIS" EntitySet="TBLSATIS" />
+    </AssociationSet>
+    <AssociationSet Name="FK_URUNLER_TBLFIRMALAR" Association="Self.FK_URUNLER_TBLFIRMALAR">
+      <End Role="TBLFIRMALAR" EntitySet="TBLFIRMALAR" />
+      <End Role="URUNLER" EntitySet="URUNLER" />
+    </AssociationSet>
+    <AssociationSet Name="FK_URUNLER_TBLURUNKATEGORI" Association="Self.FK_URUNLER_TBLURUNKATEGORI">
+      <End Role="TBLURUNKATEGORI" EntitySet="TBLURUNKATEGORI" />
+      <End Role="URUNLER" EntitySet="URUNLER" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

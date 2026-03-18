@@ -1,0 +1,682 @@
+C:\Users\alper\source\repos\A101\bin\Debug\A101.exe.config
+C:\Users\alper\source\repos\A101\bin\Debug\A101.exe
+C:\Users\alper\source\repos\A101\bin\Debug\A101.pdb
+C:\Users\alper\source\repos\A101\bin\Debug\Interop.WMPLib.dll
+C:\Users\alper\source\repos\A101\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\source\repos\A101\obj\Debug\A101.csproj.AssemblyReference.cache
+C:\Users\alper\source\repos\A101\obj\Debug\Interop.WMPLib.dll
+C:\Users\alper\source\repos\A101\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\source\repos\A101\obj\Debug\A101.csproj.ResolveComReference.cache
+C:\Users\alper\source\repos\A101\obj\Debug\A101.Properties.Resources.resources
+C:\Users\alper\source\repos\A101\obj\Debug\A101.csproj.GenerateResource.cache
+C:\Users\alper\source\repos\A101\obj\Debug\A101.csproj.CoreCompileInputs.cache
+C:\Users\alper\source\repos\A101\obj\Debug\A101.exe
+C:\Users\alper\source\repos\A101\obj\Debug\A101.pdb
+C:\Users\alper\source\repos\A101\obj\Debug\A101.A101.resources
+C:\Users\alper\source\repos\A101\obj\Debug\A101.A101_LOGIN.resources
+C:\Users\alper\source\repos\A101\obj\Debug\A101.A101_ANA_SAYFA.resources
+C:\Users\alper\source\repos\A101\obj\Debug\A101.Forms.FormCustomers.resources
+C:\Users\alper\source\repos\A101\obj\Debug\A101.Forms.FormNotifications.resources
+C:\Users\alper\source\repos\A101\obj\Debug\A101.Forms.FormOrders.resources
+C:\Users\alper\source\repos\A101\obj\Debug\A101.Forms.FormProduct.resources
+C:\Users\alper\source\repos\A101\obj\Debug\A101.Forms.FormReporting.resources
+C:\Users\alper\source\repos\A101\obj\Debug\A101.Forms.FormSettings.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101\bin\Debug\A101.exe.config
+C:\Users\alper\Desktop\new project\4.8.1\A101\bin\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101\bin\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101\bin\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.csproj.AssemblyReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.csproj.ResolveComReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.A101_ANA_SAYFA.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.A101.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.A101_LOGIN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.Forms.FormCustomers.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.Forms.FormNotifications.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.Forms.FormOrders.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.Forms.FormProduct.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.Forms.FormReporting.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.Forms.FormSettings.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.Properties.Resources.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.csproj.GenerateResource.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.csproj.CoreCompileInputs.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101\obj\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.csproj.AssemblyReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.csproj.ResolveComReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.A101_ANA_SAYFA.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.A101.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.A101_LOGIN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.Properties.Resources.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.csproj.GenerateResource.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.csproj.CoreCompileInputs.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\bin\Debug\A101.exe.config
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\bin\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\bin\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\bin\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\bin\Debug\videos\Giris_Video.mp4
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.Forms.PERSONEL.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.Forms.PERSONEL_SEKME.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.Forms.DEPARTMAN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.Forms.AYARLAR.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal)\obj\Debug\A101.Forms.STOK.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\bin\Debug\videos\Giris_Video.mp4
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\bin\Debug\A101.exe.config
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\bin\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\bin\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\bin\Debug\EntityFramework.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\bin\Debug\EntityFramework.xml
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\bin\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.csproj.AssemblyReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.csproj.ResolveComReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.A101_ANA_SAYFA.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.A101.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.A101_LOGIN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.Forms.AYARLAR.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.Forms.DEPARTMAN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.Forms.PERSONEL.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.Forms.PERSONEL_SEKME.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.Forms.STOK.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.Properties.Resources.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.csproj.GenerateResource.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.csproj.CoreCompileInputs.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.csproj.Up2Date
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Copy (2)\obj\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\bin\Debug\videos\Giris_Video.mp4
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\bin\Debug\A101.exe.config
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\bin\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\bin\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\bin\Debug\EntityFramework.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\bin\Debug\EntityFramework.xml
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\bin\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.csproj.AssemblyReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.csproj.ResolveComReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.A101_ANA_SAYFA.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.A101.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.A101_LOGIN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.AYARLAR.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.DEPARTMAN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.PERSONEL_SEKME.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.STOK.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Properties.Resources.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.csproj.GenerateResource.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.csproj.CoreCompileInputs.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.csproj.Up2Date
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.PERSONEL_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.SATIS.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.CEKSENET.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.FIRMALAR.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.MUSTERI.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.DEPARTMAN_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.URUN_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.URUN_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.FIRMA_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.FIRMA_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.MUSTERI_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.MUSTERI_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Copy (formal) - Veritabanı var\obj\Debug\A101.Forms.BILDIRIM.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\bin\Debug\videos\Giris_Video.mp4
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\bin\Debug\A101.exe.config
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\bin\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\bin\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\bin\Debug\EntityFramework.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\bin\Debug\EntityFramework.xml
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\bin\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.csproj.AssemblyReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.csproj.ResolveComReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.A101_ANA_SAYFA.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.A101.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.A101_LOGIN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.AYARLAR.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.BILDIRIM.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.CEKSENET.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.DEPARTMAN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.DEPARTMAN_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.FIRMALAR.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.FIRMA_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.FIRMA_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.MUSTERI.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.MUSTERI_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.MUSTERI_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.PERSONEL_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.PERSONEL_SEKME.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.SATIS.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.STOK.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.URUN_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.URUN_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Properties.Resources.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.csproj.GenerateResource.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.csproj.CoreCompileInputs.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.csproj.Up2Date
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu\obj\Debug\A101.Forms.PERSONEL_ODE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\bin\Debug\videos\Giris_Video.mp4
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\bin\Debug\A101.exe.config
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\bin\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\bin\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\bin\Debug\EntityFramework.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\bin\Debug\EntityFramework.xml
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\bin\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.csproj.AssemblyReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.csproj.ResolveComReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.A101_ANA_SAYFA.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.A101.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.A101_LOGIN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.AYARLAR.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.BILDIRIM.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.CEKSENET.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.DEPARTMAN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.DEPARTMAN_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.FIRMALAR.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.FIRMA_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.FIRMA_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.MUSTERI.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.MUSTERI_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.MUSTERI_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.PERSONEL_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.PERSONEL_ODE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.PERSONEL_ODEME.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.PERSONEL_SEKME.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.SATIS.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.STOK.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.URUN_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Forms.URUN_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.Properties.Resources.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.csproj.GenerateResource.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.csproj.CoreCompileInputs.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.csproj.Up2Date
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya\obj\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\bin\Debug\videos\Giris_Video.mp4
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\bin\Debug\A101.exe.config
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\bin\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\bin\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\bin\Debug\EntityFramework.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\bin\Debug\EntityFramework.xml
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\bin\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.csproj.AssemblyReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.csproj.ResolveComReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.A101_ANA_SAYFA.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.A101.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.A101_LOGIN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.AYARLAR.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.BILDIRIM.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.CEKSENET.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.DEPARTMAN.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.DEPARTMAN_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.FIRMALAR.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.FIRMA_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.FIRMA_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.MUSTERI.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.MUSTERI_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.MUSTERI_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.PERSONEL_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.PERSONEL_ODEME.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.PERSONEL_SEKME.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.SATIS.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.STOK.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.URUN_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.URUN_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Properties.Resources.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.csproj.GenerateResource.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.csproj.CoreCompileInputs.cache
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.csproj.Up2Date
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.KASA.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.KASA_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.CEK_SENET_YAZ.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.NEW_KASA.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.GUNLUK_HARCAMA.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.GUNLUK_HARCAMA_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.FIRMADAN_URUN_AL.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.PERSONEL_TOPLU_ODEME.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.HESABA_YAZ.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.BORC_ODE.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.STOK_TAKİP.resources
+C:\Users\alper\Desktop\new project\4.8.1\A101 - Alperen Sezen.Yunus Kılıçoğlu - Kopya - Kopya\obj\Debug\A101.Forms.FIRMAYA_ODEME.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\videos\Giris_Video.mp4
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\A101.exe.config
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\A101.pdb
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\EntityFramework.dll
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\EntityFramework.xml
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.csproj.AssemblyReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\Interop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.csproj.ResolveComReference.cache
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.A101_ANA_SAYFA.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.A101.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.A101_LOGIN.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.AYARLAR.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.BILDIRIM.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.BORC_ODE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.CEKSENET.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.CEK_SENET_YAZ.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.DEPARTMAN.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.DEPARTMAN_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.FIRMADAN_URUN_AL.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.FIRMALAR.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.FIRMAYA_ODEME.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.FIRMA_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.FIRMA_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.GUNLUK_HARCAMA.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.GUNLUK_HARCAMA_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.HESABA_YAZ.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.KASA.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.KASA_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.MUSTERI.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.MUSTERI_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.MUSTERI_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.NEW_KASA.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.PERSONEL_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.PERSONEL_ODEME.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.PERSONEL_SEKME.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.PERSONEL_TOPLU_ODEME.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.SATIS.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.STOK.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.STOK_TAKİP.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.URUN_EKLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.URUN_GUNCELLE.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Properties.Resources.resources
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.csproj.GenerateResource.cache
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.csproj.CoreCompileInputs.cache
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.csproj.Up2Date
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.exe
+C:\Users\alper\Desktop\new project\4.8.1\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.pdb
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\videos\Giris_Video.mp4
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\A101.exe.config
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\A101.exe
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\A101.pdb
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\EntityFramework.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\EntityFramework.SqlServer.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\EntityFramework.xml
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\EntityFramework.SqlServer.xml
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\Interop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\bin\Debug\AxInterop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.csproj.AssemblyReference.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\Interop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\AxInterop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.csproj.ResolveComReference.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.A101_ANA_SAYFA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.A101.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.A101_LOGIN.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.AYARLAR.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.BILDIRIM.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.BORC_ODE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.CEKSENET.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.CEK_SENET_YAZ.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.DEPARTMAN.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.DEPARTMAN_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.FIRMADAN_URUN_AL.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.FIRMALAR.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.FIRMAYA_ODEME.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.FIRMA_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.FIRMA_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.GUNLUK_HARCAMA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.GUNLUK_HARCAMA_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.HESABA_YAZ.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.KASA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.KASA_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.MUSTERI.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.MUSTERI_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.MUSTERI_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.NEW_KASA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.PERSONEL_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.PERSONEL_ODEME.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.PERSONEL_TOPLU_ODEME.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.SATIS.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.STOK.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.STOK_TAKİP.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.URUN_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Forms.URUN_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.Properties.Resources.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.csproj.GenerateResource.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.csproj.CoreCompileInputs.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.csproj.Up2Date
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.exe
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu\obj\Debug\A101.pdb
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\bin\Debug\videos\Giris_Video.mp4
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\bin\Debug\A101.exe.config
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\bin\Debug\A101.exe
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\bin\Debug\A101.pdb
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\bin\Debug\EntityFramework.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\bin\Debug\EntityFramework.SqlServer.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\bin\Debug\EntityFramework.xml
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\bin\Debug\EntityFramework.SqlServer.xml
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\bin\Debug\Interop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\bin\Debug\AxInterop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.csproj.AssemblyReference.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\Interop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\AxInterop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.csproj.ResolveComReference.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.A101_ANA_SAYFA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.A101.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.A101_LOGIN.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.AYARLAR.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.BILDIRIM.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.BORC_ODE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.CEKSENET.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.CEK_SENET_YAZ.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.DEPARTMAN.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.DEPARTMAN_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.FIRMADAN_URUN_AL.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.FIRMALAR.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.FIRMAYA_ODEME.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.FIRMA_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.FIRMA_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.GUNLUK_HARCAMA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.GUNLUK_HARCAMA_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.HESABA_YAZ.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.KASA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.KASA_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.MUSTERI.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.MUSTERI_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.MUSTERI_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.NEW_KASA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.PERSONEL_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.PERSONEL_ODEME.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.PERSONEL_TOPLU_ODEME.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.SATIS.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.STOK.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.STOK_TAKİP.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.URUN_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Forms.URUN_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.Properties.Resources.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.csproj.GenerateResource.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.csproj.CoreCompileInputs.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.csproj.Up2Date
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.exe
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - düzenleme öncesi yedek\obj\Debug\A101.pdb
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\videos\Giris_Video.mp4
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\A101.exe.config
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\A101.exe
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\A101.pdb
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\EntityFramework.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\EntityFramework.SqlServer.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\EntityFramework.xml
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\EntityFramework.SqlServer.xml
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\Interop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\AxInterop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.AssemblyReference.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\Interop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\AxInterop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.ResolveComReference.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.A101_ANA_SAYFA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.A101.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.A101_LOGIN.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.AYARLAR.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.BILDIRIM.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.BORC_ODE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.CEKSENET.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.CEK_SENET_YAZ.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.DEPARTMAN.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.DEPARTMAN_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMADAN_URUN_AL.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMALAR.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMAYA_ODEME.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMA_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMA_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.GUNLUK_HARCAMA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.GUNLUK_HARCAMA_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.HESABA_YAZ.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.KASA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.KASA_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.MUSTERI.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.MUSTERI_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.MUSTERI_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.NEW_KASA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_ODEME.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_TOPLU_ODEME.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.SATIS.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.STOK.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.STOK_TAKİP.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.URUN_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.URUN_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Properties.Resources.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.GenerateResource.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.CoreCompileInputs.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.Up2Date
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.exe
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.pdb
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.MUHASEBE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.AssemblyReference.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\Interop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\AxInterop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.ResolveComReference.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.A101_ANA_SAYFA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.A101.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.A101_LOGIN.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.AYARLAR.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.BILDIRIM.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.BORC_ODE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.CEKSENET.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.CEK_SENET_YAZ.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.DEPARTMAN.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.DEPARTMAN_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMADAN_URUN_AL.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMALAR.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMAYA_ODEME.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMA_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMA_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.GUNLUK_HARCAMA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.GUNLUK_HARCAMA_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.HESABA_YAZ.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.KASA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.KASA_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.MUHASEBE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.MUSTERI.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.MUSTERI_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.MUSTERI_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.NEW_KASA.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_ODEME.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_TOPLU_ODEME.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.SATIS.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.STOK.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.STOK_TAKİP.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.URUN_EKLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.URUN_GUNCELLE.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Properties.Resources.resources
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.GenerateResource.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.CoreCompileInputs.cache
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.exe
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.pdb
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\videos\Giris_Video.mp4
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\A101.exe.config
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\A101.exe
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\A101.pdb
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\EntityFramework.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\EntityFramework.xml
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\Interop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\AxInterop.WMPLib.dll
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.Up2Date
+D:\projeğ\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\ALPEREN SEZEN -  YUNUS KILIÇOĞLU\procedure donusturulmeden kurtama goruntusu\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.URUNKATEGORI.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\videos\Giris_Video.mp4
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\A101.exe.config
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\A101.exe
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\A101.pdb
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\EntityFramework.dll
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\EntityFramework.xml
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\Interop.WMPLib.dll
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.AssemblyReference.cache
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\Interop.WMPLib.dll
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.ResolveComReference.cache
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.A101_ANA_SAYFA.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.A101.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.A101_LOGIN.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.AYARLAR.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.BILDIRIM.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.BORC_ODE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.CEKSENET.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.CEK_SENET_YAZ.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.DEPARTMAN.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.DEPARTMAN_GUNCELLE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMADAN_URUN_AL.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMALAR.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMAYA_ODEME.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMA_EKLE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.FIRMA_GUNCELLE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.GUNLUK_HARCAMA.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.GUNLUK_HARCAMA_EKLE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.HESABA_YAZ.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.KASA.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.KASA_EKLE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.MUHASEBE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.MUSTERI.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.MUSTERI_EKLE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.MUSTERI_GUNCELLE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.NEW_KASA.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_GUNCELLE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_ODEME.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.PERSONEL_TOPLU_ODEME.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.SATIS.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.STOK.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.STOK_TAKİP.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.URUNKATEGORI.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.URUN_EKLE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Forms.URUN_GUNCELLE.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.Properties.Resources.resources
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.GenerateResource.cache
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.CoreCompileInputs.cache
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.csproj.Up2Date
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.exe
+C:\Users\yunus\OneDrive\Masaüstü\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - kullanımda\obj\Debug\A101.pdb
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\bin\Debug\videos\Giris_Video.mp4
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\bin\Debug\A101.exe.config
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\bin\Debug\A101.exe
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\bin\Debug\A101.pdb
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\bin\Debug\EntityFramework.dll
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\bin\Debug\EntityFramework.xml
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\bin\Debug\Interop.WMPLib.dll
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.csproj.AssemblyReference.cache
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\Interop.WMPLib.dll
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.csproj.ResolveComReference.cache
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.A101_ANA_SAYFA.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.A101.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.A101_LOGIN.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.AYARLAR.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.BILDIRIM.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.BORC_ODE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.CEKSENET.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.CEK_SENET_YAZ.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.DEPARTMAN.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.DEPARTMAN_EKLE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.DEPARTMAN_GUNCELLE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.FIRMADAN_URUN_AL.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.FIRMALAR.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.FIRMAYA_ODEME.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.FIRMA_EKLE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.FIRMA_GUNCELLE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.GUNLUK_HARCAMA.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.GUNLUK_HARCAMA_EKLE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.HESABA_YAZ.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.KASA.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.KASA_EKLE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.MUHASEBE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.MUSTERI.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.MUSTERI_EKLE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.MUSTERI_GUNCELLE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.NEW_KASA.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.PERSONEL_EKLE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.PERSONEL_GORUNTULE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.PERSONEL_GUNCELLE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.PERSONEL_ODEME.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.PERSONEL_TOPLU_ODEME.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.SATIS.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.STOK.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.STOK_TAKİP.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.URUNKATEGORI.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.URUN_EKLE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Forms.URUN_GUNCELLE.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.Properties.Resources.resources
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.csproj.GenerateResource.cache
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.csproj.CoreCompileInputs.cache
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.csproj.Up2Date
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.exe
+C:\Users\AYASCELL\Desktop\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final\A101 - Alperen Sezen.Yunus Kılıçoğlu - Market Otomasyonu - Final1\obj\Debug\A101.pdb

@@ -1,0 +1,1189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|c:\\users\\alper\\downloads\\bahar final\\a101 - alperen sezen.yunus k\u0131l\u0131\u00E7o\u011Flu - market otomasyonu - final\\a101 - alperen sezen.yunus k\u0131l\u0131\u00E7o\u011Flu - market otomasyonu - final1\\forms\\departman_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\departman_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\departman_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\departman_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\departman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\departman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\ceksenet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\ceksenet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\cek_senet_yaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\cek_senet_yaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\borc_ode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\borc_ode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\bildirim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\bildirim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\borc_ode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\borc_ode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\ayarlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\ayarlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\personel_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\personel_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\personel_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\personel_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\a101_loading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:a101_loading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\new_kasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\new_kasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\new_kasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\new_kasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\kasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\kasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\kasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\kasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\a101_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:a101_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\a101_ana_sayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:a101_ana_sayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\a101_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:a101_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\a101_ana_sayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:a101_ana_sayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\personel_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\personel_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\personel_odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\personel_odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\personel_odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\personel_odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\personel_toplu_odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\personel_toplu_odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\personel_toplu_odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\personel_toplu_odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\satis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\satis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\satis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\satis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\musteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\musteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\stok_tak\u0130p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\stok_tak\u0130p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\gunluk_harcama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\gunluk_harcama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\firmalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\firmalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\ceksenet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\ceksenet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\musteri_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\musteri_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\stok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\stok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\stok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\stok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\stok_tak\u0130p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\stok_tak\u0130p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\urunkategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\urunkategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\urun_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\urun_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\urun_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\urun_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\urun_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\urun_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\urun_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\urun_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\cek_senet_yaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\cek_senet_yaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\firma_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\firma_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\firma_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\firma_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\urunkategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\urunkategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\gunluk_harcama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\gunluk_harcama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\firmaya_odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\firmaya_odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\hesaba_yaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\hesaba_yaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\hesaba_yaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\hesaba_yaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\firmadan_urun_al.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\firmadan_urun_al.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\gunluk_harcama_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\gunluk_harcama_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\gunluk_harcama_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\gunluk_harcama_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\departman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\departman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\personel_goruntule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\personel_goruntule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\personel_goruntule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\personel_goruntule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\musteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\musteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\muhasebe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\muhasebe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\musteri_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\musteri_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\musteri_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\musteri_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\musteri_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\musteri_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\muhasebe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\muhasebe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\bildirim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\bildirim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\kasa_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\kasa_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\firmaya_odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\firmaya_odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\firmalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\firmalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\firmadan_urun_al.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\firmadan_urun_al.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\firma_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\firma_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\personel_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\personel_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\kasa_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\kasa_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\firma_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\firma_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\departman_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\departman_guncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\forms\\departman_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE27904-0397-40EA-AB82-160F3170D781}|A101.csproj|solutionrelative:forms\\departman_ekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 361,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CEK_SENET_YAZ.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\CEK_SENET_YAZ.cs",
+              "RelativeDocumentMoniker": "Forms\\CEK_SENET_YAZ.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\CEK_SENET_YAZ.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\CEK_SENET_YAZ.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:06:41.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CEKSENET.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\CEKSENET.cs",
+              "RelativeDocumentMoniker": "Forms\\CEKSENET.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\CEKSENET.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\CEKSENET.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T18:14:55.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DEPARTMAN.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\DEPARTMAN.cs",
+              "RelativeDocumentMoniker": "Forms\\DEPARTMAN.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\DEPARTMAN.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\DEPARTMAN.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T18:21:05.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DEPARTMAN_EKLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\DEPARTMAN_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\DEPARTMAN_EKLE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\DEPARTMAN_EKLE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\DEPARTMAN_EKLE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T18:41:01.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DEPARTMAN_GUNCELLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\DEPARTMAN_GUNCELLE.cs",
+              "RelativeDocumentMoniker": "Forms\\DEPARTMAN_GUNCELLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\DEPARTMAN_GUNCELLE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Forms\\DEPARTMAN_GUNCELLE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T18:40:57.847Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T19:22:14.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BORC_ODE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\BORC_ODE.cs",
+              "RelativeDocumentMoniker": "Forms\\BORC_ODE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\BORC_ODE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\BORC_ODE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:06:30.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BILDIRIM.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\BILDIRIM.cs",
+              "RelativeDocumentMoniker": "Forms\\BILDIRIM.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\BILDIRIM.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\BILDIRIM.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T18:40:50.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BORC_ODE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\BORC_ODE.cs",
+              "RelativeDocumentMoniker": "Forms\\BORC_ODE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\BORC_ODE.cs",
+              "RelativeToolTip": "Forms\\BORC_ODE.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:06:32.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AYARLAR.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\AYARLAR.cs",
+              "RelativeDocumentMoniker": "Forms\\AYARLAR.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\AYARLAR.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\AYARLAR.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:06:06.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PERSONEL_EKLE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\PERSONEL_EKLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_EKLE.cs",
+              "RelativeToolTip": "Forms\\PERSONEL_EKLE.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAQwKcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:11:24.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PERSONEL_EKLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\PERSONEL_EKLE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\PERSONEL_EKLE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\PERSONEL_EKLE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:11:23.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NEW_KASA.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\NEW_KASA.cs",
+              "RelativeDocumentMoniker": "Forms\\NEW_KASA.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\NEW_KASA.cs",
+              "RelativeToolTip": "Forms\\NEW_KASA.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwFgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:11:35.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NEW_KASA.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\NEW_KASA.cs",
+              "RelativeDocumentMoniker": "Forms\\NEW_KASA.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\NEW_KASA.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\NEW_KASA.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:11:34.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "KASA.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\KASA.cs",
+              "RelativeDocumentMoniker": "Forms\\KASA.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\KASA.cs",
+              "RelativeToolTip": "Forms\\KASA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:07.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "KASA.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\KASA.cs",
+              "RelativeDocumentMoniker": "Forms\\KASA.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\KASA.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\KASA.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:05.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Model1.edmx",
+              "RelativeDocumentMoniker": "Model1.edmx",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-05-14T19:27:47.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "A101_LOADING.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\A101_LOADING.cs",
+              "RelativeDocumentMoniker": "A101_LOADING.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101_LOADING.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101_LOADING.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T22:20:01.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "A101_ANA_SAYFA.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\A101_ANA_SAYFA.cs",
+              "RelativeDocumentMoniker": "A101_ANA_SAYFA.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\A101_ANA_SAYFA.cs",
+              "RelativeToolTip": "A101_ANA_SAYFA.cs",
+              "ViewState": "AgIAACUCAAAAAAAAAAAAACUCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T19:27:30.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "A101_LOGIN.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\A101_LOGIN.cs",
+              "RelativeDocumentMoniker": "A101_LOGIN.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\A101_LOGIN.cs",
+              "RelativeToolTip": "A101_LOGIN.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T08:44:15.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "A101_ANA_SAYFA.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\A101_ANA_SAYFA.cs",
+              "RelativeDocumentMoniker": "A101_ANA_SAYFA.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101_ANA_SAYFA.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101_ANA_SAYFA.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T19:27:17.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "A101_LOGIN.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\A101_LOGIN.cs",
+              "RelativeDocumentMoniker": "A101_LOGIN.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101_LOGIN.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101_LOGIN.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T21:56:42.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PERSONEL_GUNCELLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_GUNCELLE.cs",
+              "RelativeDocumentMoniker": "Forms\\PERSONEL_GUNCELLE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\PERSONEL_GUNCELLE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\PERSONEL_GUNCELLE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:05:26.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PERSONEL_ODEME.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_ODEME.cs",
+              "RelativeDocumentMoniker": "Forms\\PERSONEL_ODEME.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_ODEME.cs",
+              "RelativeToolTip": "Forms\\PERSONEL_ODEME.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAmwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:10:37.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PERSONEL_ODEME.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_ODEME.cs",
+              "RelativeDocumentMoniker": "Forms\\PERSONEL_ODEME.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\PERSONEL_ODEME.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\PERSONEL_ODEME.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:10:34.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PERSONEL_TOPLU_ODEME.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_TOPLU_ODEME.cs",
+              "RelativeDocumentMoniker": "Forms\\PERSONEL_TOPLU_ODEME.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_TOPLU_ODEME.cs",
+              "RelativeToolTip": "Forms\\PERSONEL_TOPLU_ODEME.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:10:28.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PERSONEL_TOPLU_ODEME.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_TOPLU_ODEME.cs",
+              "RelativeDocumentMoniker": "Forms\\PERSONEL_TOPLU_ODEME.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\PERSONEL_TOPLU_ODEME.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\PERSONEL_TOPLU_ODEME.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:10:27.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAADVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-13T10:42:20.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "MUSTERI_EKLE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\MUSTERI_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\MUSTERI_EKLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\MUSTERI_EKLE.cs",
+              "RelativeToolTip": "Forms\\MUSTERI_EKLE.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:11:52.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SATIS.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\SATIS.cs",
+              "RelativeDocumentMoniker": "Forms\\SATIS.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\SATIS.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\SATIS.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:10:15.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "STOK_TAK\u0130P.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\STOK_TAK\u0130P.cs",
+              "RelativeDocumentMoniker": "Forms\\STOK_TAK\u0130P.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\STOK_TAK\u0130P.cs",
+              "RelativeToolTip": "Forms\\STOK_TAK\u0130P.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAwI0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:58.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CEKSENET.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\CEKSENET.cs",
+              "RelativeDocumentMoniker": "Forms\\CEKSENET.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\CEKSENET.cs",
+              "RelativeToolTip": "Forms\\CEKSENET.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwFYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T18:15:36.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MUSTERI.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\MUSTERI.cs",
+              "RelativeDocumentMoniker": "Forms\\MUSTERI.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\MUSTERI.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\MUSTERI.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:12:01.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SATIS.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\SATIS.cs",
+              "RelativeDocumentMoniker": "Forms\\SATIS.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\SATIS.cs",
+              "RelativeToolTip": "Forms\\SATIS.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:10:16.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GUNLUK_HARCAMA.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\GUNLUK_HARCAMA.cs",
+              "RelativeDocumentMoniker": "Forms\\GUNLUK_HARCAMA.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\GUNLUK_HARCAMA.cs",
+              "RelativeToolTip": "Forms\\GUNLUK_HARCAMA.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:08:35.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FIRMALAR.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMALAR.cs",
+              "RelativeDocumentMoniker": "Forms\\FIRMALAR.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMALAR.cs",
+              "RelativeToolTip": "Forms\\FIRMALAR.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwDUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:08:13.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "MUSTERI_EKLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\MUSTERI_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\MUSTERI_EKLE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\MUSTERI_EKLE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\MUSTERI_EKLE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:11:50.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "MUSTERI_GUNCELLE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\MUSTERI_GUNCELLE.cs",
+              "RelativeDocumentMoniker": "Forms\\MUSTERI_GUNCELLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\MUSTERI_GUNCELLE.cs",
+              "RelativeToolTip": "Forms\\MUSTERI_GUNCELLE.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:11:44.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "STOK.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\STOK.cs",
+              "RelativeDocumentMoniker": "Forms\\STOK.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\STOK.cs",
+              "RelativeToolTip": "Forms\\STOK.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:10:07.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "MUSTERI_GUNCELLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\MUSTERI_GUNCELLE.cs",
+              "RelativeDocumentMoniker": "Forms\\MUSTERI_GUNCELLE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\MUSTERI_GUNCELLE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\MUSTERI_GUNCELLE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:11:43.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "MUHASEBE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\MUHASEBE.cs",
+              "RelativeDocumentMoniker": "Forms\\MUHASEBE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\MUHASEBE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\MUHASEBE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:23.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "MUSTERI.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\MUSTERI.cs",
+              "RelativeDocumentMoniker": "Forms\\MUSTERI.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\MUSTERI.cs",
+              "RelativeToolTip": "Forms\\MUSTERI.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAQwGkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:12:05.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "PERSONEL_GORUNTULE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_GORUNTULE.cs",
+              "RelativeDocumentMoniker": "Forms\\PERSONEL_GORUNTULE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_GORUNTULE.cs",
+              "RelativeToolTip": "Forms\\PERSONEL_GORUNTULE.cs",
+              "ViewState": "AgIAABECAAAAAAAAAAAgwBYCAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:10:59.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "PERSONEL_GORUNTULE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_GORUNTULE.cs",
+              "RelativeDocumentMoniker": "Forms\\PERSONEL_GORUNTULE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\PERSONEL_GORUNTULE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\PERSONEL_GORUNTULE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:10:58.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "PERSONEL_GUNCELLE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_GUNCELLE.cs",
+              "RelativeDocumentMoniker": "Forms\\PERSONEL_GUNCELLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\PERSONEL_GUNCELLE.cs",
+              "RelativeToolTip": "Forms\\PERSONEL_GUNCELLE.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAqwA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:05:27.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "STOK.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\STOK.cs",
+              "RelativeDocumentMoniker": "Forms\\STOK.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\STOK.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\STOK.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:10:06.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "STOK_TAK\u0130P.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\STOK_TAK\u0130P.cs",
+              "RelativeDocumentMoniker": "Forms\\STOK_TAK\u0130P.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\STOK_TAK\u0130P.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\STOK_TAK\u0130P.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:57.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "URUN_EKLE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\URUN_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\URUN_EKLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\URUN_EKLE.cs",
+              "RelativeToolTip": "Forms\\URUN_EKLE.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAApwIIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:49.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "URUN_EKLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\URUN_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\URUN_EKLE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\URUN_EKLE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\URUN_EKLE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:49.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "URUN_GUNCELLE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\URUN_GUNCELLE.cs",
+              "RelativeDocumentMoniker": "Forms\\URUN_GUNCELLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\URUN_GUNCELLE.cs",
+              "RelativeToolTip": "Forms\\URUN_GUNCELLE.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAnwJMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:41.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "URUN_GUNCELLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\URUN_GUNCELLE.cs",
+              "RelativeDocumentMoniker": "Forms\\URUN_GUNCELLE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\URUN_GUNCELLE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\URUN_GUNCELLE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:40.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "URUNKATEGORI.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\URUNKATEGORI.cs",
+              "RelativeDocumentMoniker": "Forms\\URUNKATEGORI.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\URUNKATEGORI.cs",
+              "RelativeToolTip": "Forms\\URUNKATEGORI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:38.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "URUNKATEGORI.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\URUNKATEGORI.cs",
+              "RelativeDocumentMoniker": "Forms\\URUNKATEGORI.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\URUNKATEGORI.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\URUNKATEGORI.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:37.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "MUHASEBE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\MUHASEBE.cs",
+              "RelativeDocumentMoniker": "Forms\\MUHASEBE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\MUHASEBE.cs",
+              "RelativeToolTip": "Forms\\MUHASEBE.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAAAN4AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:26.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "KASA_EKLE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\KASA_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\KASA_EKLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\KASA_EKLE.cs",
+              "RelativeToolTip": "Forms\\KASA_EKLE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:16.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "KASA_EKLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\KASA_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\KASA_EKLE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\KASA_EKLE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\KASA_EKLE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:09:15.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "GUNLUK_HARCAMA_EKLE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\GUNLUK_HARCAMA_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\GUNLUK_HARCAMA_EKLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\GUNLUK_HARCAMA_EKLE.cs",
+              "RelativeToolTip": "Forms\\GUNLUK_HARCAMA_EKLE.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADgvx4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:08:44.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "GUNLUK_HARCAMA_EKLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\GUNLUK_HARCAMA_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\GUNLUK_HARCAMA_EKLE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\GUNLUK_HARCAMA_EKLE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\GUNLUK_HARCAMA_EKLE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:08:43.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GUNLUK_HARCAMA.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\GUNLUK_HARCAMA.cs",
+              "RelativeDocumentMoniker": "Forms\\GUNLUK_HARCAMA.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\GUNLUK_HARCAMA.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\GUNLUK_HARCAMA.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:08:33.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "FIRMAYA_ODEME.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMAYA_ODEME.cs",
+              "RelativeDocumentMoniker": "Forms\\FIRMAYA_ODEME.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMAYA_ODEME.cs",
+              "RelativeToolTip": "Forms\\FIRMAYA_ODEME.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAABwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:08:26.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "HESABA_YAZ.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\HESABA_YAZ.cs",
+              "RelativeDocumentMoniker": "Forms\\HESABA_YAZ.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\HESABA_YAZ.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\HESABA_YAZ.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T11:07:58.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "HESABA_YAZ.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\HESABA_YAZ.cs",
+              "RelativeDocumentMoniker": "Forms\\HESABA_YAZ.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\HESABA_YAZ.cs",
+              "RelativeToolTip": "Forms\\HESABA_YAZ.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T11:07:59.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "FIRMADAN_URUN_AL.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMADAN_URUN_AL.cs",
+              "RelativeDocumentMoniker": "Forms\\FIRMADAN_URUN_AL.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMADAN_URUN_AL.cs",
+              "RelativeToolTip": "Forms\\FIRMADAN_URUN_AL.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAADUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:08:05.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FIRMA_GUNCELLE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMA_GUNCELLE.cs",
+              "RelativeDocumentMoniker": "Forms\\FIRMA_GUNCELLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMA_GUNCELLE.cs",
+              "RelativeToolTip": "Forms\\FIRMA_GUNCELLE.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAAB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:07:57.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "FIRMA_EKLE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMA_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\FIRMA_EKLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMA_EKLE.cs",
+              "RelativeToolTip": "Forms\\FIRMA_EKLE.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAAC8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:07:47.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "DEPARTMAN_GUNCELLE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\DEPARTMAN_GUNCELLE.cs",
+              "RelativeDocumentMoniker": "Forms\\DEPARTMAN_GUNCELLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\DEPARTMAN_GUNCELLE.cs",
+              "RelativeToolTip": "Forms\\DEPARTMAN_GUNCELLE.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAhwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:07:32.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "FIRMA_EKLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMA_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\FIRMA_EKLE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\FIRMA_EKLE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\FIRMA_EKLE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T18:40:57.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "FIRMALAR.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMALAR.cs",
+              "RelativeDocumentMoniker": "Forms\\FIRMALAR.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\FIRMALAR.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\FIRMALAR.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T18:40:58.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "FIRMAYA_ODEME.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMAYA_ODEME.cs",
+              "RelativeDocumentMoniker": "Forms\\FIRMAYA_ODEME.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\FIRMAYA_ODEME.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\FIRMAYA_ODEME.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T18:42:21.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "DEPARTMAN_EKLE.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\DEPARTMAN_EKLE.cs",
+              "RelativeDocumentMoniker": "Forms\\DEPARTMAN_EKLE.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\DEPARTMAN_EKLE.cs",
+              "RelativeToolTip": "Forms\\DEPARTMAN_EKLE.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAIA1wD8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:07:25.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DEPARTMAN.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\DEPARTMAN.cs",
+              "RelativeDocumentMoniker": "Forms\\DEPARTMAN.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\DEPARTMAN.cs",
+              "RelativeToolTip": "Forms\\DEPARTMAN.cs",
+              "ViewState": "AgIAAPQBAAAAAAAAAAAmwBsCAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T18:28:01.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "FIRMADAN_URUN_AL.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMADAN_URUN_AL.cs",
+              "RelativeDocumentMoniker": "Forms\\FIRMADAN_URUN_AL.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\FIRMADAN_URUN_AL.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\FIRMADAN_URUN_AL.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T18:42:21.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "FIRMA_GUNCELLE.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\FIRMA_GUNCELLE.cs",
+              "RelativeDocumentMoniker": "Forms\\FIRMA_GUNCELLE.cs",
+              "ToolTip": "C:\\Users\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\FIRMA_GUNCELLE.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\yunus\\OneDrive\\Masa\u00FCst\u00FC\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - kullan\u0131mda\\Forms\\FIRMA_GUNCELLE.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T18:40:56.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CEK_SENET_YAZ.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\CEK_SENET_YAZ.cs",
+              "RelativeDocumentMoniker": "Forms\\CEK_SENET_YAZ.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\CEK_SENET_YAZ.cs",
+              "RelativeToolTip": "Forms\\CEK_SENET_YAZ.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:06:43.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "BILDIRIM.cs",
+              "DocumentMoniker": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\BILDIRIM.cs",
+              "RelativeDocumentMoniker": "Forms\\BILDIRIM.cs",
+              "ToolTip": "C:\\Users\\alper\\Downloads\\bahar final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final\\A101 - Alperen Sezen.Yunus K\u0131l\u0131\u00E7o\u011Flu - Market Otomasyonu - Final1\\Forms\\BILDIRIM.cs",
+              "RelativeToolTip": "Forms\\BILDIRIM.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAAAEMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:06:18.887Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

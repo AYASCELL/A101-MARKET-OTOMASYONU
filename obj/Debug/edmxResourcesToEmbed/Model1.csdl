@@ -1,0 +1,848 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="A101VTModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityContainer Name="A101VTEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
+    <EntitySet Name="TBLDEPARTMAN" EntityType="A101VTModel.TBLDEPARTMAN" />
+    <EntitySet Name="TBLPERSONEL" EntityType="A101VTModel.TBLPERSONEL" />
+    <AssociationSet Name="FK_PERSONEL_DEPARTMAN1" Association="A101VTModel.FK_PERSONEL_DEPARTMAN1">
+      <End Role="TBLDEPARTMAN" EntitySet="TBLDEPARTMAN" />
+      <End Role="TBLPERSONEL" EntitySet="TBLPERSONEL" />
+    </AssociationSet>
+    <EntitySet Name="SIPARIS" EntityType="A101VTModel.SIPARIS" />
+    <EntitySet Name="URUNLER" EntityType="A101VTModel.URUNLER" />
+    <EntitySet Name="TBLFIRMALAR" EntityType="A101VTModel.TBLFIRMALAR" />
+    <EntitySet Name="TBLODEMETUR" EntityType="A101VTModel.TBLODEMETUR" />
+    <EntitySet Name="TBLPERSONELODEME" EntityType="A101VTModel.TBLPERSONELODEME" />
+    <AssociationSet Name="FK_TBLPERSONELODEME_TBLODEMETUR" Association="A101VTModel.FK_TBLPERSONELODEME_TBLODEMETUR">
+      <End Role="TBLODEMETUR" EntitySet="TBLODEMETUR" />
+      <End Role="TBLPERSONELODEME" EntitySet="TBLPERSONELODEME" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLPERSONELODEME_TBLPERSONEL" Association="A101VTModel.FK_TBLPERSONELODEME_TBLPERSONEL">
+      <End Role="TBLPERSONEL" EntitySet="TBLPERSONEL" />
+      <End Role="TBLPERSONELODEME" EntitySet="TBLPERSONELODEME" />
+    </AssociationSet>
+    <FunctionImport Name="sp_alterdiagram">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+      <Parameter Name="version" Mode="In" Type="Int32" />
+      <Parameter Name="definition" Mode="In" Type="Binary" />
+    </FunctionImport>
+    <FunctionImport Name="sp_creatediagram">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+      <Parameter Name="version" Mode="In" Type="Int32" />
+      <Parameter Name="definition" Mode="In" Type="Binary" />
+    </FunctionImport>
+    <FunctionImport Name="sp_dropdiagram">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_helpdiagramdefinition" ReturnType="Collection(A101VTModel.sp_helpdiagramdefinition_Result)">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_helpdiagrams" ReturnType="Collection(A101VTModel.sp_helpdiagrams_Result)">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_renamediagram">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+      <Parameter Name="new_diagramname" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="sp_upgraddiagrams" />
+    <EntitySet Name="TBLKASA" EntityType="A101VTModel.TBLKASA" />
+    <EntitySet Name="TBLCEKSENET" EntityType="A101VTModel.TBLCEKSENET" />
+    <AssociationSet Name="FK_CEKSENET_TBLFIRMALAR1" Association="A101VTModel.FK_CEKSENET_TBLFIRMALAR1">
+      <End Role="TBLFIRMALAR" EntitySet="TBLFIRMALAR" />
+      <End Role="TBLCEKSENET" EntitySet="TBLCEKSENET" />
+    </AssociationSet>
+    <EntitySet Name="TBLPERSONELODEMET" EntityType="A101VTModel.TBLPERSONELODEMET" />
+    <AssociationSet Name="FK_TBLPERSONELODEMET_TBLODEMETUR" Association="A101VTModel.FK_TBLPERSONELODEMET_TBLODEMETUR">
+      <End Role="TBLODEMETUR" EntitySet="TBLODEMETUR" />
+      <End Role="TBLPERSONELODEMET" EntitySet="TBLPERSONELODEMET" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLPERSONELODEMET_TBLPERSONEL" Association="A101VTModel.FK_TBLPERSONELODEMET_TBLPERSONEL">
+      <End Role="TBLPERSONEL" EntitySet="TBLPERSONEL" />
+      <End Role="TBLPERSONELODEMET" EntitySet="TBLPERSONELODEMET" />
+    </AssociationSet>
+    <EntitySet Name="TBLGELIRGIDERTUR" EntityType="A101VTModel.TBLGELIRGIDERTUR" />
+    <AssociationSet Name="FK_TBLKASA_TBLGELIRGIDERTUR" Association="A101VTModel.FK_TBLKASA_TBLGELIRGIDERTUR">
+      <End Role="TBLGELIRGIDERTUR" EntitySet="TBLGELIRGIDERTUR" />
+      <End Role="TBLKASA" EntitySet="TBLKASA" />
+    </AssociationSet>
+    <EntitySet Name="TBLGUNLUKHARCAMA" EntityType="A101VTModel.TBLGUNLUKHARCAMA" />
+    <EntitySet Name="TBLHARCAMATUR" EntityType="A101VTModel.TBLHARCAMATUR" />
+    <AssociationSet Name="FK_TBLGUNLUKHARCAMA_TBLHARCAMATUR" Association="A101VTModel.FK_TBLGUNLUKHARCAMA_TBLHARCAMATUR">
+      <End Role="TBLHARCAMATUR" EntitySet="TBLHARCAMATUR" />
+      <End Role="TBLGUNLUKHARCAMA" EntitySet="TBLGUNLUKHARCAMA" />
+    </AssociationSet>
+    <EntitySet Name="TBLFIRMAHAREKETLERI" EntityType="A101VTModel.TBLFIRMAHAREKETLERI" />
+    <EntitySet Name="TBLFIRMAYAODEME" EntityType="A101VTModel.TBLFIRMAYAODEME" />
+    <AssociationSet Name="FK_TBLFIRMAHAREKETLERI_TBLFIRMALAR" Association="A101VTModel.FK_TBLFIRMAHAREKETLERI_TBLFIRMALAR">
+      <End Role="TBLFIRMALAR" EntitySet="TBLFIRMALAR" />
+      <End Role="TBLFIRMAHAREKETLERI" EntitySet="TBLFIRMAHAREKETLERI" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLFIRMAHAREKETLERI_URUNLER" Association="A101VTModel.FK_TBLFIRMAHAREKETLERI_URUNLER">
+      <End Role="URUNLER" EntitySet="URUNLER" />
+      <End Role="TBLFIRMAHAREKETLERI" EntitySet="TBLFIRMAHAREKETLERI" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLFIRMAYAODEME_TBLFIRMALAR" Association="A101VTModel.FK_TBLFIRMAYAODEME_TBLFIRMALAR">
+      <End Role="TBLFIRMALAR" EntitySet="TBLFIRMALAR" />
+      <End Role="TBLFIRMAYAODEME" EntitySet="TBLFIRMAYAODEME" />
+    </AssociationSet>
+    <AssociationSet Name="FK_URUNLER_TBLFIRMALAR" Association="A101VTModel.FK_URUNLER_TBLFIRMALAR">
+      <End Role="TBLFIRMALAR" EntitySet="TBLFIRMALAR" />
+      <End Role="URUNLER" EntitySet="URUNLER" />
+    </AssociationSet>
+    <EntitySet Name="TBLMUSTERI" EntityType="A101VTModel.TBLMUSTERI" />
+    <EntitySet Name="TBLMUSTERIBORC" EntityType="A101VTModel.TBLMUSTERIBORC" />
+    <EntitySet Name="TBLMUSTERIODEME" EntityType="A101VTModel.TBLMUSTERIODEME" />
+    <AssociationSet Name="FK_TBLMUSTERIBORC_TBLMUSTERI" Association="A101VTModel.FK_TBLMUSTERIBORC_TBLMUSTERI">
+      <End Role="TBLMUSTERI" EntitySet="TBLMUSTERI" />
+      <End Role="TBLMUSTERIBORC" EntitySet="TBLMUSTERIBORC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLMUSTERIODEME_TBLMUSTERI" Association="A101VTModel.FK_TBLMUSTERIODEME_TBLMUSTERI">
+      <End Role="TBLMUSTERI" EntitySet="TBLMUSTERI" />
+      <End Role="TBLMUSTERIODEME" EntitySet="TBLMUSTERIODEME" />
+    </AssociationSet>
+    <EntitySet Name="TBLHATIRLAT" EntityType="A101VTModel.TBLHATIRLAT" />
+    <EntitySet Name="TBLHESAPODEME" EntityType="A101VTModel.TBLHESAPODEME" />
+    <EntitySet Name="TBLODEMETURU" EntityType="A101VTModel.TBLODEMETURU" />
+    <EntitySet Name="TBLSATIS" EntityType="A101VTModel.TBLSATIS" />
+    <EntitySet Name="TBLSERVISTURU" EntityType="A101VTModel.TBLSERVISTURU" />
+    <AssociationSet Name="FK_TBLHESAPODEME_TBLMUSTERI" Association="A101VTModel.FK_TBLHESAPODEME_TBLMUSTERI">
+      <End Role="TBLMUSTERI" EntitySet="TBLMUSTERI" />
+      <End Role="TBLHESAPODEME" EntitySet="TBLHESAPODEME" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLHESAPODEME_TBLODEMETURU" Association="A101VTModel.FK_TBLHESAPODEME_TBLODEMETURU">
+      <End Role="TBLODEMETURU" EntitySet="TBLODEMETURU" />
+      <End Role="TBLHESAPODEME" EntitySet="TBLHESAPODEME" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLSATIS_URUNLER" Association="A101VTModel.FK_TBLSATIS_URUNLER">
+      <End Role="URUNLER" EntitySet="URUNLER" />
+      <End Role="TBLSATIS" EntitySet="TBLSATIS" />
+    </AssociationSet>
+    <EntitySet Name="TBLADISYON" EntityType="A101VTModel.TBLADISYON" />
+    <AssociationSet Name="FK_TBLADISYON_TBLPERSONEL" Association="A101VTModel.FK_TBLADISYON_TBLPERSONEL">
+      <End Role="TBLPERSONEL" EntitySet="TBLPERSONEL" />
+      <End Role="TBLADISYON" EntitySet="TBLADISYON" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLADISYON_TBLSERVISTURU" Association="A101VTModel.FK_TBLADISYON_TBLSERVISTURU">
+      <End Role="TBLSERVISTURU" EntitySet="TBLSERVISTURU" />
+      <End Role="TBLADISYON" EntitySet="TBLADISYON" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLHESAPODEME_TBLADISYON" Association="A101VTModel.FK_TBLHESAPODEME_TBLADISYON">
+      <End Role="TBLADISYON" EntitySet="TBLADISYON" />
+      <End Role="TBLHESAPODEME" EntitySet="TBLHESAPODEME" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TBLSATIS_TBLADISYON" Association="A101VTModel.FK_TBLSATIS_TBLADISYON">
+      <End Role="TBLADISYON" EntitySet="TBLADISYON" />
+      <End Role="TBLSATIS" EntitySet="TBLSATIS" />
+    </AssociationSet>
+    <FunctionImport Name="DepartmanKaydet">
+      <Parameter Name="DepartmanAdi" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="DepartmanGuncelle">
+      <Parameter Name="DepartmanGuncelle" Mode="In" Type="String" />
+      <Parameter Name="GelenId" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="DepartmanSil">
+      <Parameter Name="GelenId" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="FirmaKaydet">
+      <Parameter Name="FirmaAdi" Mode="In" Type="String" />
+      <Parameter Name="Yetkili" Mode="In" Type="String" />
+      <Parameter Name="Unvan" Mode="In" Type="String" />
+      <Parameter Name="Telefon" Mode="In" Type="String" />
+      <Parameter Name="Adres" Mode="In" Type="String" />
+      <Parameter Name="EPosta" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="FirmaGuncelle">
+      <Parameter Name="FirmaGelenID" Mode="In" Type="Int32" />
+      <Parameter Name="FirmaAdi" Mode="In" Type="String" />
+      <Parameter Name="Yetkili" Mode="In" Type="String" />
+      <Parameter Name="Unvan" Mode="In" Type="String" />
+      <Parameter Name="Telefon" Mode="In" Type="String" />
+      <Parameter Name="Adres" Mode="In" Type="String" />
+      <Parameter Name="EPosta" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="PersonelEkle">
+      <Parameter Name="TCKimlik" Mode="In" Type="String" />
+      <Parameter Name="Adi" Mode="In" Type="String" />
+      <Parameter Name="Soyadi" Mode="In" Type="String" />
+      <Parameter Name="Gorevi" Mode="In" Type="Int32" />
+      <Parameter Name="Telefon" Mode="In" Type="String" />
+      <Parameter Name="Cinsiyet" Mode="In" Type="Boolean" />
+      <Parameter Name="Adres" Mode="In" Type="String" />
+      <Parameter Name="DogumTarihi" Mode="In" Type="DateTime" />
+      <Parameter Name="MedeniHali" Mode="In" Type="Boolean" />
+      <Parameter Name="Maas" Mode="In" Type="Decimal" />
+      <Parameter Name="Resim" Mode="In" Type="String" />
+    </FunctionImport>
+    <EntitySet Name="TBLURUNKATEGORI" EntityType="A101VTModel.TBLURUNKATEGORI" />
+    <AssociationSet Name="FK_URUNLER_TBLURUNKATEGORI" Association="A101VTModel.FK_URUNLER_TBLURUNKATEGORI">
+      <End Role="TBLURUNKATEGORI" EntitySet="TBLURUNKATEGORI" />
+      <End Role="URUNLER" EntitySet="URUNLER" />
+    </AssociationSet>
+    <FunctionImport Name="UrunEkle">
+      <Parameter Name="BarkodNo" Mode="In" Type="String" />
+      <Parameter Name="UrunAdi" Mode="In" Type="String" />
+      <Parameter Name="AlisFiyati" Mode="In" Type="Decimal" />
+      <Parameter Name="SatisFiyati" Mode="In" Type="Decimal" />
+      <Parameter Name="Miktar" Mode="In" Type="Int32" />
+      <Parameter Name="Marka" Mode="In" Type="String" />
+      <Parameter Name="Firma" Mode="In" Type="Int32" />
+      <Parameter Name="Kategori" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="UrunGuncelle">
+      <Parameter Name="UrunGelenID" Mode="In" Type="Int32" />
+      <Parameter Name="BarkodNo" Mode="In" Type="String" />
+      <Parameter Name="UrunAdi" Mode="In" Type="String" />
+      <Parameter Name="AlisFiyati" Mode="In" Type="Decimal" />
+      <Parameter Name="SatisFiyati" Mode="In" Type="Decimal" />
+      <Parameter Name="Miktar" Mode="In" Type="Int32" />
+      <Parameter Name="Marka" Mode="In" Type="String" />
+      <Parameter Name="Firma" Mode="In" Type="Int32" />
+      <Parameter Name="Kategori" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="FirmaAra" ReturnType="Collection(A101VTModel.FirmaAra_Result)">
+      <Parameter Name="FirmaAdi" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="FirmaGetir" ReturnType="Collection(A101VTModel.FirmaGetir_Result)" />
+    <FunctionImport Name="DeparmanGetir" ReturnType="Collection(A101VTModel.DeparmanGetir_Result)" />
+    <FunctionImport Name="DepartmanAra" ReturnType="Collection(A101VTModel.DepartmanAra_Result)">
+      <Parameter Name="DepartmanAdi" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="DepartmanPersonelGetir" ReturnType="Collection(A101VTModel.DepartmanPersonelGetir_Result)">
+      <Parameter Name="TiklananPersonel" Mode="In" Type="Int32" />
+    </FunctionImport>
+  </EntityContainer>
+  <EntityType Name="TBLDEPARTMAN">
+    <Key>
+      <PropertyRef Name="DEPARTMANID" />
+    </Key>
+    <Property Name="DEPARTMANID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="DEPARTMANADI" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="TBLPERSONEL" Relationship="A101VTModel.FK_PERSONEL_DEPARTMAN1" FromRole="TBLDEPARTMAN" ToRole="TBLPERSONEL" />
+    <Property Name="DURUM" Type="Boolean" />
+  </EntityType>
+  <EntityType Name="TBLPERSONEL">
+    <Key>
+      <PropertyRef Name="PERSONELID" />
+    </Key>
+    <Property Name="PERSONELID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TC" Type="String" MaxLength="11" FixedLength="true" Unicode="false" />
+    <Property Name="ADI" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="SOYADI" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="DEPARTMAN" Type="Int32" />
+    <Property Name="CINSIYET" Type="Boolean" />
+    <Property Name="DOGUMYERI" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="DOGUMTARIHI" Type="DateTime" Precision="0" />
+    <NavigationProperty Name="TBLDEPARTMAN" Relationship="A101VTModel.FK_PERSONEL_DEPARTMAN1" FromRole="TBLPERSONEL" ToRole="TBLDEPARTMAN" />
+    <Property Name="MEDENI" Type="Boolean" />
+    <Property Name="MAAS" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="DURUM" Type="Boolean" />
+    <Property Name="RESIM" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="TELEFON" Type="String" MaxLength="13" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="TBLPERSONELODEME" Relationship="A101VTModel.FK_TBLPERSONELODEME_TBLPERSONEL" FromRole="TBLPERSONEL" ToRole="TBLPERSONELODEME" />
+    <NavigationProperty Name="TBLPERSONELODEMET" Relationship="A101VTModel.FK_TBLPERSONELODEMET_TBLPERSONEL" FromRole="TBLPERSONEL" ToRole="TBLPERSONELODEMET" />
+    <Property Name="GIRISTARIHI" Type="DateTime" Precision="0" />
+    <Property Name="CIKISTARIHI" Type="DateTime" Precision="0" />
+    <NavigationProperty Name="TBLADISYON" Relationship="A101VTModel.FK_TBLADISYON_TBLPERSONEL" FromRole="TBLPERSONEL" ToRole="TBLADISYON" />
+  </EntityType>
+  <Association Name="FK_PERSONEL_DEPARTMAN1">
+    <End Type="A101VTModel.TBLDEPARTMAN" Role="TBLDEPARTMAN" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLPERSONEL" Role="TBLPERSONEL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLDEPARTMAN">
+        <PropertyRef Name="DEPARTMANID" />
+      </Principal>
+      <Dependent Role="TBLPERSONEL">
+        <PropertyRef Name="DEPARTMAN" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="SIPARIS">
+    <Key>
+      <PropertyRef Name="SIPARISID" />
+    </Key>
+    <Property Name="SIPARISID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="URUN" Type="Int32" />
+    <Property Name="MUSTERI" Type="Int32" />
+    <Property Name="TARIH" Type="DateTime" Precision="0" />
+  </EntityType>
+  <EntityType Name="URUNLER">
+    <Key>
+      <PropertyRef Name="URUNID" />
+    </Key>
+    <Property Name="URUNID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="BARKODNO" Type="String" MaxLength="13" FixedLength="false" Unicode="true" />
+    <Property Name="URUNADI" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="ALISFIYATI" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="SATISFIYATI" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="MIKTAR" Type="Int32" />
+    <Property Name="MARKA" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="TBLFIRMAHAREKETLERI" Relationship="A101VTModel.FK_TBLFIRMAHAREKETLERI_URUNLER" FromRole="URUNLER" ToRole="TBLFIRMAHAREKETLERI" />
+    <Property Name="FIRMA" Type="Int32" />
+    <NavigationProperty Name="TBLFIRMALAR" Relationship="A101VTModel.FK_URUNLER_TBLFIRMALAR" FromRole="URUNLER" ToRole="TBLFIRMALAR" />
+    <NavigationProperty Name="TBLSATIS" Relationship="A101VTModel.FK_TBLSATIS_URUNLER" FromRole="URUNLER" ToRole="TBLSATIS" />
+    <Property Name="KATEGORI" Type="Int32" />
+    <NavigationProperty Name="TBLURUNKATEGORI" Relationship="A101VTModel.FK_URUNLER_TBLURUNKATEGORI" FromRole="URUNLER" ToRole="TBLURUNKATEGORI" />
+  </EntityType>
+  <EntityType Name="TBLFIRMALAR">
+    <Key>
+      <PropertyRef Name="FIRMAID" />
+    </Key>
+    <Property Name="FIRMAID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FIRMAADI" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="YETKILI" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="UNVAN" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="TELEFON" Type="String" MaxLength="13" FixedLength="false" Unicode="true" />
+    <Property Name="ADRES" Type="String" MaxLength="300" FixedLength="false" Unicode="true" />
+    <Property Name="FIRMALOGO" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="DURUM" Type="Boolean" />
+    <Property Name="BORC" Type="Decimal" Precision="18" Scale="2" />
+    <NavigationProperty Name="TBLCEKSENET" Relationship="A101VTModel.FK_CEKSENET_TBLFIRMALAR1" FromRole="TBLFIRMALAR" ToRole="TBLCEKSENET" />
+    <NavigationProperty Name="TBLFIRMAHAREKETLERI" Relationship="A101VTModel.FK_TBLFIRMAHAREKETLERI_TBLFIRMALAR" FromRole="TBLFIRMALAR" ToRole="TBLFIRMAHAREKETLERI" />
+    <NavigationProperty Name="TBLFIRMAYAODEME" Relationship="A101VTModel.FK_TBLFIRMAYAODEME_TBLFIRMALAR" FromRole="TBLFIRMALAR" ToRole="TBLFIRMAYAODEME" />
+    <NavigationProperty Name="URUNLER" Relationship="A101VTModel.FK_URUNLER_TBLFIRMALAR" FromRole="TBLFIRMALAR" ToRole="URUNLER" />
+    <Property Name="EPOSTA" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="TBLODEMETUR">
+    <Key>
+      <PropertyRef Name="TURID" />
+    </Key>
+    <Property Name="TURID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ODEMETURU" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="TBLPERSONELODEME" Relationship="A101VTModel.FK_TBLPERSONELODEME_TBLODEMETUR" FromRole="TBLODEMETUR" ToRole="TBLPERSONELODEME" />
+    <NavigationProperty Name="TBLPERSONELODEMET" Relationship="A101VTModel.FK_TBLPERSONELODEMET_TBLODEMETUR" FromRole="TBLODEMETUR" ToRole="TBLPERSONELODEMET" />
+  </EntityType>
+  <EntityType Name="TBLPERSONELODEME">
+    <Key>
+      <PropertyRef Name="PERODEMEID" />
+    </Key>
+    <Property Name="PERODEMEID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ODEMETURU" Type="Int32" />
+    <Property Name="TARIH" Type="DateTime" Precision="0" />
+    <Property Name="ODENEN" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="PERID" Type="Int32" />
+    <NavigationProperty Name="TBLODEMETUR" Relationship="A101VTModel.FK_TBLPERSONELODEME_TBLODEMETUR" FromRole="TBLPERSONELODEME" ToRole="TBLODEMETUR" />
+    <NavigationProperty Name="TBLPERSONEL" Relationship="A101VTModel.FK_TBLPERSONELODEME_TBLPERSONEL" FromRole="TBLPERSONELODEME" ToRole="TBLPERSONEL" />
+  </EntityType>
+  <Association Name="FK_TBLPERSONELODEME_TBLODEMETUR">
+    <End Type="A101VTModel.TBLODEMETUR" Role="TBLODEMETUR" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLPERSONELODEME" Role="TBLPERSONELODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLODEMETUR">
+        <PropertyRef Name="TURID" />
+      </Principal>
+      <Dependent Role="TBLPERSONELODEME">
+        <PropertyRef Name="ODEMETURU" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLPERSONELODEME_TBLPERSONEL">
+    <End Type="A101VTModel.TBLPERSONEL" Role="TBLPERSONEL" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLPERSONELODEME" Role="TBLPERSONELODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLPERSONEL">
+        <PropertyRef Name="PERSONELID" />
+      </Principal>
+      <Dependent Role="TBLPERSONELODEME">
+        <PropertyRef Name="PERID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <ComplexType Name="sp_helpdiagramdefinition_Result">
+    <Property Type="Int32" Name="version" Nullable="true" />
+    <Property Type="Binary" Name="definition" Nullable="true" />
+  </ComplexType>
+  <ComplexType Name="sp_helpdiagrams_Result">
+    <Property Type="String" Name="Database" Nullable="true" MaxLength="128" />
+    <Property Type="String" Name="Name" Nullable="false" MaxLength="128" />
+    <Property Type="Int32" Name="ID" Nullable="false" />
+    <Property Type="String" Name="Owner" Nullable="true" MaxLength="128" />
+    <Property Type="Int32" Name="OwnerID" Nullable="false" />
+  </ComplexType>
+  <EntityType Name="TBLKASA">
+    <Key>
+      <PropertyRef Name="KASAID" />
+    </Key>
+    <Property Name="KASAID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TUR" Type="Boolean" />
+    <Property Name="TARIH" Type="DateTime" Precision="0" />
+    <Property Name="TUTAR" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="ACIKLAMA" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="GELIRGIDERTURU" Type="Int32" />
+    <NavigationProperty Name="TBLGELIRGIDERTUR" Relationship="A101VTModel.FK_TBLKASA_TBLGELIRGIDERTUR" FromRole="TBLKASA" ToRole="TBLGELIRGIDERTUR" />
+  </EntityType>
+  <EntityType Name="TBLCEKSENET">
+    <Key>
+      <PropertyRef Name="CEKSENETID" />
+    </Key>
+    <Property Name="CEKSENETID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TUR" Type="Boolean" />
+    <Property Name="YAZMATARIHI" Type="DateTime" Precision="0" />
+    <Property Name="ODEMETARIHI" Type="DateTime" Precision="0" />
+    <Property Name="FIRMA" Type="Int32" />
+    <Property Name="TUTAR" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="DURUM" Type="Boolean" />
+    <Property Name="ACIKLAMA" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="TBLFIRMALAR" Relationship="A101VTModel.FK_CEKSENET_TBLFIRMALAR1" FromRole="TBLCEKSENET" ToRole="TBLFIRMALAR" />
+  </EntityType>
+  <Association Name="FK_CEKSENET_TBLFIRMALAR1">
+    <End Type="A101VTModel.TBLFIRMALAR" Role="TBLFIRMALAR" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLCEKSENET" Role="TBLCEKSENET" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLFIRMALAR">
+        <PropertyRef Name="FIRMAID" />
+      </Principal>
+      <Dependent Role="TBLCEKSENET">
+        <PropertyRef Name="FIRMA" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="TBLPERSONELODEMET">
+    <Key>
+      <PropertyRef Name="PERODEMEIDT" />
+    </Key>
+    <Property Name="PERODEMEIDT" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ODEMEMETURT" Type="Int32" />
+    <Property Name="TARIHT" Type="DateTime" Precision="0" />
+    <Property Name="ODENENT" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="PERIDT" Type="Int32" />
+    <NavigationProperty Name="TBLODEMETUR" Relationship="A101VTModel.FK_TBLPERSONELODEMET_TBLODEMETUR" FromRole="TBLPERSONELODEMET" ToRole="TBLODEMETUR" />
+    <NavigationProperty Name="TBLPERSONEL" Relationship="A101VTModel.FK_TBLPERSONELODEMET_TBLPERSONEL" FromRole="TBLPERSONELODEMET" ToRole="TBLPERSONEL" />
+  </EntityType>
+  <Association Name="FK_TBLPERSONELODEMET_TBLODEMETUR">
+    <End Type="A101VTModel.TBLODEMETUR" Role="TBLODEMETUR" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLPERSONELODEMET" Role="TBLPERSONELODEMET" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLODEMETUR">
+        <PropertyRef Name="TURID" />
+      </Principal>
+      <Dependent Role="TBLPERSONELODEMET">
+        <PropertyRef Name="ODEMEMETURT" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLPERSONELODEMET_TBLPERSONEL">
+    <End Type="A101VTModel.TBLPERSONEL" Role="TBLPERSONEL" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLPERSONELODEMET" Role="TBLPERSONELODEMET" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLPERSONEL">
+        <PropertyRef Name="PERSONELID" />
+      </Principal>
+      <Dependent Role="TBLPERSONELODEMET">
+        <PropertyRef Name="PERIDT" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="TBLGELIRGIDERTUR">
+    <Key>
+      <PropertyRef Name="GELIRGIDERTURID" />
+    </Key>
+    <Property Name="GELIRGIDERTURID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="GELIRGIDERTURU" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="TBLKASA" Relationship="A101VTModel.FK_TBLKASA_TBLGELIRGIDERTUR" FromRole="TBLGELIRGIDERTUR" ToRole="TBLKASA" />
+  </EntityType>
+  <Association Name="FK_TBLKASA_TBLGELIRGIDERTUR">
+    <End Type="A101VTModel.TBLGELIRGIDERTUR" Role="TBLGELIRGIDERTUR" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLKASA" Role="TBLKASA" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLGELIRGIDERTUR">
+        <PropertyRef Name="GELIRGIDERTURID" />
+      </Principal>
+      <Dependent Role="TBLKASA">
+        <PropertyRef Name="GELIRGIDERTURU" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="TBLGUNLUKHARCAMA">
+    <Key>
+      <PropertyRef Name="HARCAID" />
+    </Key>
+    <Property Name="HARCAID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="HARCAMATURU" Type="Int32" />
+    <Property Name="ACIKLAMA" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="TUTAR" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="TARIH" Type="DateTime" Precision="0" />
+    <NavigationProperty Name="TBLHARCAMATUR" Relationship="A101VTModel.FK_TBLGUNLUKHARCAMA_TBLHARCAMATUR" FromRole="TBLGUNLUKHARCAMA" ToRole="TBLHARCAMATUR" />
+  </EntityType>
+  <EntityType Name="TBLHARCAMATUR">
+    <Key>
+      <PropertyRef Name="HARCATURID" />
+    </Key>
+    <Property Name="HARCATURID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="HARCAMATURU" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="TBLGUNLUKHARCAMA" Relationship="A101VTModel.FK_TBLGUNLUKHARCAMA_TBLHARCAMATUR" FromRole="TBLHARCAMATUR" ToRole="TBLGUNLUKHARCAMA" />
+  </EntityType>
+  <Association Name="FK_TBLGUNLUKHARCAMA_TBLHARCAMATUR">
+    <End Type="A101VTModel.TBLHARCAMATUR" Role="TBLHARCAMATUR" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLGUNLUKHARCAMA" Role="TBLGUNLUKHARCAMA" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLHARCAMATUR">
+        <PropertyRef Name="HARCATURID" />
+      </Principal>
+      <Dependent Role="TBLGUNLUKHARCAMA">
+        <PropertyRef Name="HARCAMATURU" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="TBLFIRMAHAREKETLERI">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="URUN" Type="Int32" />
+    <Property Name="ACIKLAMA" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="TUTAR" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="TARIH" Type="DateTime" Precision="0" />
+    <Property Name="MIKTAR" Type="Int32" />
+    <Property Name="FIRMA" Type="Int32" />
+    <NavigationProperty Name="TBLFIRMALAR" Relationship="A101VTModel.FK_TBLFIRMAHAREKETLERI_TBLFIRMALAR" FromRole="TBLFIRMAHAREKETLERI" ToRole="TBLFIRMALAR" />
+    <NavigationProperty Name="URUNLER" Relationship="A101VTModel.FK_TBLFIRMAHAREKETLERI_URUNLER" FromRole="TBLFIRMAHAREKETLERI" ToRole="URUNLER" />
+  </EntityType>
+  <EntityType Name="TBLFIRMAYAODEME">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FIRMA" Type="Int32" />
+    <Property Name="TARIH" Type="DateTime" Precision="0" />
+    <Property Name="TUTAR" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="ACIKLAMA" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="TBLFIRMALAR" Relationship="A101VTModel.FK_TBLFIRMAYAODEME_TBLFIRMALAR" FromRole="TBLFIRMAYAODEME" ToRole="TBLFIRMALAR" />
+  </EntityType>
+  <Association Name="FK_TBLFIRMAHAREKETLERI_TBLFIRMALAR">
+    <End Type="A101VTModel.TBLFIRMALAR" Role="TBLFIRMALAR" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLFIRMAHAREKETLERI" Role="TBLFIRMAHAREKETLERI" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLFIRMALAR">
+        <PropertyRef Name="FIRMAID" />
+      </Principal>
+      <Dependent Role="TBLFIRMAHAREKETLERI">
+        <PropertyRef Name="FIRMA" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLFIRMAHAREKETLERI_URUNLER">
+    <End Type="A101VTModel.URUNLER" Role="URUNLER" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLFIRMAHAREKETLERI" Role="TBLFIRMAHAREKETLERI" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="URUNLER">
+        <PropertyRef Name="URUNID" />
+      </Principal>
+      <Dependent Role="TBLFIRMAHAREKETLERI">
+        <PropertyRef Name="URUN" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLFIRMAYAODEME_TBLFIRMALAR">
+    <End Type="A101VTModel.TBLFIRMALAR" Role="TBLFIRMALAR" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLFIRMAYAODEME" Role="TBLFIRMAYAODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLFIRMALAR">
+        <PropertyRef Name="FIRMAID" />
+      </Principal>
+      <Dependent Role="TBLFIRMAYAODEME">
+        <PropertyRef Name="FIRMA" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_URUNLER_TBLFIRMALAR">
+    <End Type="A101VTModel.TBLFIRMALAR" Role="TBLFIRMALAR" Multiplicity="0..1" />
+    <End Type="A101VTModel.URUNLER" Role="URUNLER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLFIRMALAR">
+        <PropertyRef Name="FIRMAID" />
+      </Principal>
+      <Dependent Role="URUNLER">
+        <PropertyRef Name="FIRMA" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="TBLMUSTERI">
+    <Key>
+      <PropertyRef Name="MUSTERIID" />
+    </Key>
+    <Property Name="MUSTERIID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="MUSTERIADI" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="MUSTERISOYADI" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="TELEFON" Type="String" MaxLength="12" FixedLength="true" Unicode="false" />
+    <Property Name="ADRES" Type="String" MaxLength="300" FixedLength="false" Unicode="true" />
+    <Property Name="DURUM" Type="Boolean" />
+    <NavigationProperty Name="TBLMUSTERIBORC" Relationship="A101VTModel.FK_TBLMUSTERIBORC_TBLMUSTERI" FromRole="TBLMUSTERI" ToRole="TBLMUSTERIBORC" />
+    <NavigationProperty Name="TBLMUSTERIODEME" Relationship="A101VTModel.FK_TBLMUSTERIODEME_TBLMUSTERI" FromRole="TBLMUSTERI" ToRole="TBLMUSTERIODEME" />
+    <NavigationProperty Name="TBLHESAPODEME" Relationship="A101VTModel.FK_TBLHESAPODEME_TBLMUSTERI" FromRole="TBLMUSTERI" ToRole="TBLHESAPODEME" />
+  </EntityType>
+  <EntityType Name="TBLMUSTERIBORC">
+    <Key>
+      <PropertyRef Name="BORCID" />
+    </Key>
+    <Property Name="BORCID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TARIH" Type="DateTime" Precision="0" />
+    <Property Name="ACIKLAMA" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="TUTAR" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="MUSTERI" Type="Int32" />
+    <NavigationProperty Name="TBLMUSTERI" Relationship="A101VTModel.FK_TBLMUSTERIBORC_TBLMUSTERI" FromRole="TBLMUSTERIBORC" ToRole="TBLMUSTERI" />
+  </EntityType>
+  <EntityType Name="TBLMUSTERIODEME">
+    <Key>
+      <PropertyRef Name="ODEMEID" />
+    </Key>
+    <Property Name="ODEMEID" Type="Int32" Nullable="false" />
+    <Property Name="TARIH" Type="DateTime" Precision="0" />
+    <Property Name="ACIKLAMA" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="TUTAR" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="MUSTERI" Type="Int32" />
+    <NavigationProperty Name="TBLMUSTERI" Relationship="A101VTModel.FK_TBLMUSTERIODEME_TBLMUSTERI" FromRole="TBLMUSTERIODEME" ToRole="TBLMUSTERI" />
+  </EntityType>
+  <Association Name="FK_TBLMUSTERIBORC_TBLMUSTERI">
+    <End Type="A101VTModel.TBLMUSTERI" Role="TBLMUSTERI" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLMUSTERIBORC" Role="TBLMUSTERIBORC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLMUSTERI">
+        <PropertyRef Name="MUSTERIID" />
+      </Principal>
+      <Dependent Role="TBLMUSTERIBORC">
+        <PropertyRef Name="MUSTERI" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLMUSTERIODEME_TBLMUSTERI">
+    <End Type="A101VTModel.TBLMUSTERI" Role="TBLMUSTERI" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLMUSTERIODEME" Role="TBLMUSTERIODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLMUSTERI">
+        <PropertyRef Name="MUSTERIID" />
+      </Principal>
+      <Dependent Role="TBLMUSTERIODEME">
+        <PropertyRef Name="MUSTERI" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="TBLHATIRLAT">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="BASLIK" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="ACIKLAMA" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="TARIH" Type="DateTime" Precision="0" />
+  </EntityType>
+  <EntityType Name="TBLHESAPODEME">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ADISYONID" Type="Int32" />
+    <Property Name="ODEMETURID" Type="Int32" />
+    <Property Name="ARATOPLAM" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="KDVTUTAR" Type="Decimal" Precision="18" Scale="0" />
+    <Property Name="INDIRIM" Type="Decimal" Precision="18" Scale="0" />
+    <Property Name="TOPLAMTUTAR" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="TARIH" Type="DateTime" Precision="0" />
+    <Property Name="MUSTERIID" Type="Int32" />
+    <Property Name="DURUM" Type="Boolean" />
+    <NavigationProperty Name="TBLMUSTERI" Relationship="A101VTModel.FK_TBLHESAPODEME_TBLMUSTERI" FromRole="TBLHESAPODEME" ToRole="TBLMUSTERI" />
+    <NavigationProperty Name="TBLODEMETURU" Relationship="A101VTModel.FK_TBLHESAPODEME_TBLODEMETURU" FromRole="TBLHESAPODEME" ToRole="TBLODEMETURU" />
+    <NavigationProperty Name="TBLADISYON" Relationship="A101VTModel.FK_TBLHESAPODEME_TBLADISYON" FromRole="TBLHESAPODEME" ToRole="TBLADISYON" />
+  </EntityType>
+  <EntityType Name="TBLODEMETURU">
+    <Key>
+      <PropertyRef Name="ODEMEID" />
+    </Key>
+    <Property Name="ODEMEID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ODEMETURU" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ACIKLAMA" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DURUM" Type="Boolean" />
+    <NavigationProperty Name="TBLHESAPODEME" Relationship="A101VTModel.FK_TBLHESAPODEME_TBLODEMETURU" FromRole="TBLODEMETURU" ToRole="TBLHESAPODEME" />
+  </EntityType>
+  <EntityType Name="TBLSATIS">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ADISYON" Type="Int32" />
+    <Property Name="URUNID" Type="Int32" />
+    <Property Name="ADET" Type="Int32" />
+    <Property Name="DURUM" Type="Boolean" />
+    <NavigationProperty Name="URUNLER" Relationship="A101VTModel.FK_TBLSATIS_URUNLER" FromRole="TBLSATIS" ToRole="URUNLER" />
+    <NavigationProperty Name="TBLADISYON" Relationship="A101VTModel.FK_TBLSATIS_TBLADISYON" FromRole="TBLSATIS" ToRole="TBLADISYON" />
+  </EntityType>
+  <EntityType Name="TBLSERVISTURU">
+    <Key>
+      <PropertyRef Name="SERVISID" />
+    </Key>
+    <Property Name="SERVISID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="SERVISTURU" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ACIKLAMA" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DURUM" Type="Boolean" />
+    <NavigationProperty Name="TBLADISYON" Relationship="A101VTModel.FK_TBLADISYON_TBLSERVISTURU" FromRole="TBLSERVISTURU" ToRole="TBLADISYON" />
+  </EntityType>
+  <Association Name="FK_TBLHESAPODEME_TBLMUSTERI">
+    <End Type="A101VTModel.TBLMUSTERI" Role="TBLMUSTERI" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLHESAPODEME" Role="TBLHESAPODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLMUSTERI">
+        <PropertyRef Name="MUSTERIID" />
+      </Principal>
+      <Dependent Role="TBLHESAPODEME">
+        <PropertyRef Name="MUSTERIID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLHESAPODEME_TBLODEMETURU">
+    <End Type="A101VTModel.TBLODEMETURU" Role="TBLODEMETURU" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLHESAPODEME" Role="TBLHESAPODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLODEMETURU">
+        <PropertyRef Name="ODEMEID" />
+      </Principal>
+      <Dependent Role="TBLHESAPODEME">
+        <PropertyRef Name="ODEMETURID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLSATIS_URUNLER">
+    <End Type="A101VTModel.URUNLER" Role="URUNLER" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLSATIS" Role="TBLSATIS" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="URUNLER">
+        <PropertyRef Name="URUNID" />
+      </Principal>
+      <Dependent Role="TBLSATIS">
+        <PropertyRef Name="URUNID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="TBLADISYON">
+    <Key>
+      <PropertyRef Name="ADISYONID" />
+    </Key>
+    <Property Name="ADISYONID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="SERVISTURNO" Type="Int32" />
+    <Property Name="PERSONELID" Type="Int32" />
+    <Property Name="MUSTERIID" Type="Int32" />
+    <Property Name="TARIH" Type="DateTime" Precision="0" />
+    <Property Name="DURUM" Type="Boolean" />
+    <NavigationProperty Name="TBLPERSONEL" Relationship="A101VTModel.FK_TBLADISYON_TBLPERSONEL" FromRole="TBLADISYON" ToRole="TBLPERSONEL" />
+    <NavigationProperty Name="TBLSERVISTURU" Relationship="A101VTModel.FK_TBLADISYON_TBLSERVISTURU" FromRole="TBLADISYON" ToRole="TBLSERVISTURU" />
+    <NavigationProperty Name="TBLHESAPODEME" Relationship="A101VTModel.FK_TBLHESAPODEME_TBLADISYON" FromRole="TBLADISYON" ToRole="TBLHESAPODEME" />
+    <NavigationProperty Name="TBLSATIS" Relationship="A101VTModel.FK_TBLSATIS_TBLADISYON" FromRole="TBLADISYON" ToRole="TBLSATIS" />
+  </EntityType>
+  <Association Name="FK_TBLADISYON_TBLPERSONEL">
+    <End Type="A101VTModel.TBLPERSONEL" Role="TBLPERSONEL" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLADISYON" Role="TBLADISYON" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLPERSONEL">
+        <PropertyRef Name="PERSONELID" />
+      </Principal>
+      <Dependent Role="TBLADISYON">
+        <PropertyRef Name="PERSONELID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLADISYON_TBLSERVISTURU">
+    <End Type="A101VTModel.TBLSERVISTURU" Role="TBLSERVISTURU" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLADISYON" Role="TBLADISYON" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLSERVISTURU">
+        <PropertyRef Name="SERVISID" />
+      </Principal>
+      <Dependent Role="TBLADISYON">
+        <PropertyRef Name="SERVISTURNO" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLHESAPODEME_TBLADISYON">
+    <End Type="A101VTModel.TBLADISYON" Role="TBLADISYON" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLHESAPODEME" Role="TBLHESAPODEME" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLADISYON">
+        <PropertyRef Name="ADISYONID" />
+      </Principal>
+      <Dependent Role="TBLHESAPODEME">
+        <PropertyRef Name="ADISYONID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TBLSATIS_TBLADISYON">
+    <End Type="A101VTModel.TBLADISYON" Role="TBLADISYON" Multiplicity="0..1" />
+    <End Type="A101VTModel.TBLSATIS" Role="TBLSATIS" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLADISYON">
+        <PropertyRef Name="ADISYONID" />
+      </Principal>
+      <Dependent Role="TBLSATIS">
+        <PropertyRef Name="ADISYON" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="TBLURUNKATEGORI">
+    <Key>
+      <PropertyRef Name="KATEGORIID" />
+    </Key>
+    <Property Name="KATEGORIID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="KATEGORIADI" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="URUNLER" Relationship="A101VTModel.FK_URUNLER_TBLURUNKATEGORI" FromRole="TBLURUNKATEGORI" ToRole="URUNLER" />
+    <Property Name="DURUM" Type="Boolean" />
+  </EntityType>
+  <Association Name="FK_URUNLER_TBLURUNKATEGORI">
+    <End Type="A101VTModel.TBLURUNKATEGORI" Role="TBLURUNKATEGORI" Multiplicity="0..1" />
+    <End Type="A101VTModel.URUNLER" Role="URUNLER" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TBLURUNKATEGORI">
+        <PropertyRef Name="KATEGORIID" />
+      </Principal>
+      <Dependent Role="URUNLER">
+        <PropertyRef Name="KATEGORI" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <ComplexType Name="FirmaAra_Result">
+    <Property Type="Int32" Name="FIRMAID" Nullable="false" />
+    <Property Type="String" Name="FIRMAADI" Nullable="true" MaxLength="200" />
+    <Property Type="String" Name="YETKILI" Nullable="true" MaxLength="200" />
+    <Property Type="String" Name="UNVAN" Nullable="true" MaxLength="200" />
+    <Property Type="String" Name="TELEFON" Nullable="true" MaxLength="13" />
+    <Property Type="String" Name="ADRES" Nullable="true" MaxLength="300" />
+    <Property Type="Boolean" Name="DURUM" Nullable="true" />
+    <Property Type="String" Name="EPOSTA" Nullable="true" MaxLength="200" />
+  </ComplexType>
+  <ComplexType Name="FirmaGetir_Result">
+    <Property Type="Int32" Name="FIRMAID" Nullable="false" />
+    <Property Type="String" Name="FIRMAADI" Nullable="true" MaxLength="200" />
+    <Property Type="String" Name="YETKILI" Nullable="true" MaxLength="200" />
+    <Property Type="String" Name="UNVAN" Nullable="true" MaxLength="200" />
+    <Property Type="String" Name="TELEFON" Nullable="true" MaxLength="13" />
+    <Property Type="String" Name="ADRES" Nullable="true" MaxLength="300" />
+    <Property Type="Boolean" Name="DURUM" Nullable="true" />
+    <Property Type="String" Name="EPOSTA" Nullable="true" MaxLength="200" />
+  </ComplexType>
+  <ComplexType Name="DeparmanGetir_Result">
+    <Property Type="Int32" Name="DEPARTMANID" Nullable="false" />
+    <Property Type="String" Name="DEPARTMANADI" Nullable="true" MaxLength="50" />
+  </ComplexType>
+  <ComplexType Name="DepartmanAra_Result">
+    <Property Type="Int32" Name="DEPARTMANID" Nullable="false" />
+    <Property Type="String" Name="DEPARTMANADI" Nullable="true" MaxLength="50" />
+  </ComplexType>
+  <ComplexType Name="DepartmanPersonelGetir_Result">
+    <Property Type="Int32" Name="PERSONELID" Nullable="false" />
+    <Property Type="String" Name="ADI" Nullable="true" MaxLength="200" />
+    <Property Type="String" Name="SOYADI" Nullable="true" MaxLength="200" />
+  </ComplexType>
+</Schema>
